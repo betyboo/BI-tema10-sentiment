@@ -1,0 +1,1145 @@
+id,tema_id,tema_nom,probabilitat_tema
+R00003,1,Cuina Tradicional i Brasa,0.971
+R00005,3,"Plats, Carta i Experiència",0.945
+R00006,1,Cuina Tradicional i Brasa,0.752
+R00007,1,Cuina Tradicional i Brasa,0.873
+R00011,2,"Entorn, Comarca i Excursions",0.939
+R00012,2,"Entorn, Comarca i Excursions",0.869
+R00019,1,Cuina Tradicional i Brasa,0.731
+R00040,0,Qualitat-Preu i Servei,0.941
+R00042,3,"Plats, Carta i Experiència",0.92
+R00044,2,"Entorn, Comarca i Excursions",0.747
+R00050,0,Qualitat-Preu i Servei,0.539
+R00057,0,Qualitat-Preu i Servei,0.975
+R00058,3,"Plats, Carta i Experiència",0.963
+R00059,3,"Plats, Carta i Experiència",0.976
+R00060,3,"Plats, Carta i Experiència",0.964
+R00065,2,"Entorn, Comarca i Excursions",0.826
+R00071,0,Qualitat-Preu i Servei,0.95
+R00081,3,"Plats, Carta i Experiència",0.69
+R00084,0,Qualitat-Preu i Servei,0.522
+R00102,3,"Plats, Carta i Experiència",0.953
+R00124,0,Qualitat-Preu i Servei,0.792
+R00126,2,"Entorn, Comarca i Excursions",0.964
+R00127,0,Qualitat-Preu i Servei,0.743
+R00129,0,Qualitat-Preu i Servei,0.25
+R00135,3,"Plats, Carta i Experiència",0.971
+R00137,2,"Entorn, Comarca i Excursions",0.525
+R00138,0,Qualitat-Preu i Servei,0.953
+R00141,2,"Entorn, Comarca i Excursions",0.913
+R00144,3,"Plats, Carta i Experiència",0.737
+R00148,2,"Entorn, Comarca i Excursions",0.955
+R00154,3,"Plats, Carta i Experiència",0.969
+R00156,2,"Entorn, Comarca i Excursions",0.572
+R00160,2,"Entorn, Comarca i Excursions",0.937
+R00165,1,Cuina Tradicional i Brasa,0.935
+R00166,3,"Plats, Carta i Experiència",0.607
+R00178,0,Qualitat-Preu i Servei,0.946
+R00185,3,"Plats, Carta i Experiència",0.844
+R00202,3,"Plats, Carta i Experiència",0.803
+R00206,2,"Entorn, Comarca i Excursions",0.838
+R00213,3,"Plats, Carta i Experiència",0.935
+R00217,1,Cuina Tradicional i Brasa,0.927
+R00232,0,Qualitat-Preu i Servei,0.969
+R00240,2,"Entorn, Comarca i Excursions",0.891
+R00241,2,"Entorn, Comarca i Excursions",0.824
+R00249,2,"Entorn, Comarca i Excursions",0.61
+R00252,3,"Plats, Carta i Experiència",0.805
+R00253,3,"Plats, Carta i Experiència",0.948
+R00259,3,"Plats, Carta i Experiència",0.445
+R00261,0,Qualitat-Preu i Servei,0.403
+R00267,2,"Entorn, Comarca i Excursions",0.61
+R00273,2,"Entorn, Comarca i Excursions",0.943
+R00278,0,Qualitat-Preu i Servei,0.947
+R00289,2,"Entorn, Comarca i Excursions",0.638
+R00298,1,Cuina Tradicional i Brasa,0.615
+R00303,2,"Entorn, Comarca i Excursions",0.923
+R00320,3,"Plats, Carta i Experiència",0.596
+R00321,3,"Plats, Carta i Experiència",0.595
+R00330,2,"Entorn, Comarca i Excursions",0.544
+R00342,0,Qualitat-Preu i Servei,0.902
+R00349,2,"Entorn, Comarca i Excursions",0.556
+R00351,2,"Entorn, Comarca i Excursions",0.577
+R00357,3,"Plats, Carta i Experiència",0.952
+R00360,3,"Plats, Carta i Experiència",0.714
+R00363,3,"Plats, Carta i Experiència",0.819
+R00367,2,"Entorn, Comarca i Excursions",0.722
+R00379,3,"Plats, Carta i Experiència",0.96
+R00385,2,"Entorn, Comarca i Excursions",0.921
+R00386,0,Qualitat-Preu i Servei,0.612
+R00388,2,"Entorn, Comarca i Excursions",0.805
+R00399,3,"Plats, Carta i Experiència",0.949
+R00409,2,"Entorn, Comarca i Excursions",0.93
+R00410,2,"Entorn, Comarca i Excursions",0.957
+R00413,0,Qualitat-Preu i Servei,0.843
+R00415,2,"Entorn, Comarca i Excursions",0.952
+R00420,2,"Entorn, Comarca i Excursions",0.667
+R00426,2,"Entorn, Comarca i Excursions",0.558
+R00430,3,"Plats, Carta i Experiència",0.815
+R00438,2,"Entorn, Comarca i Excursions",0.923
+R00443,2,"Entorn, Comarca i Excursions",0.872
+R00445,2,"Entorn, Comarca i Excursions",0.706
+R00457,2,"Entorn, Comarca i Excursions",0.863
+R00464,0,Qualitat-Preu i Servei,0.912
+R00468,1,Cuina Tradicional i Brasa,0.625
+R00481,3,"Plats, Carta i Experiència",0.577
+R00482,2,"Entorn, Comarca i Excursions",0.838
+R00494,2,"Entorn, Comarca i Excursions",0.751
+R00497,0,Qualitat-Preu i Servei,0.684
+R00501,3,"Plats, Carta i Experiència",0.945
+R00504,3,"Plats, Carta i Experiència",0.532
+R00508,3,"Plats, Carta i Experiència",0.432
+R00515,2,"Entorn, Comarca i Excursions",0.953
+R00519,3,"Plats, Carta i Experiència",0.454
+R00526,3,"Plats, Carta i Experiència",0.955
+R00531,3,"Plats, Carta i Experiència",0.489
+R00537,3,"Plats, Carta i Experiència",0.901
+R00539,2,"Entorn, Comarca i Excursions",0.882
+R00540,3,"Plats, Carta i Experiència",0.604
+R00550,2,"Entorn, Comarca i Excursions",0.754
+R00551,3,"Plats, Carta i Experiència",0.609
+R00552,3,"Plats, Carta i Experiència",0.399
+R00567,0,Qualitat-Preu i Servei,0.974
+R00568,2,"Entorn, Comarca i Excursions",0.737
+R00570,3,"Plats, Carta i Experiència",0.8
+R00576,3,"Plats, Carta i Experiència",0.969
+R00590,3,"Plats, Carta i Experiència",0.802
+R00601,2,"Entorn, Comarca i Excursions",0.939
+R00606,2,"Entorn, Comarca i Excursions",0.956
+R00612,3,"Plats, Carta i Experiència",0.973
+R00628,0,Qualitat-Preu i Servei,0.537
+R00633,0,Qualitat-Preu i Servei,0.887
+R00636,0,Qualitat-Preu i Servei,0.521
+R00639,0,Qualitat-Preu i Servei,0.624
+R00642,2,"Entorn, Comarca i Excursions",0.504
+R00647,3,"Plats, Carta i Experiència",0.594
+R00649,2,"Entorn, Comarca i Excursions",0.553
+R00661,2,"Entorn, Comarca i Excursions",0.855
+R00668,3,"Plats, Carta i Experiència",0.97
+R00671,2,"Entorn, Comarca i Excursions",0.929
+R00678,3,"Plats, Carta i Experiència",0.954
+R00679,0,Qualitat-Preu i Servei,0.917
+R00700,2,"Entorn, Comarca i Excursions",0.767
+R00701,3,"Plats, Carta i Experiència",0.963
+R00704,0,Qualitat-Preu i Servei,0.956
+R00706,3,"Plats, Carta i Experiència",0.739
+R00708,1,Cuina Tradicional i Brasa,0.933
+R00710,3,"Plats, Carta i Experiència",0.618
+R00723,3,"Plats, Carta i Experiència",0.809
+R00733,1,Cuina Tradicional i Brasa,0.948
+R00734,3,"Plats, Carta i Experiència",0.358
+R00739,3,"Plats, Carta i Experiència",0.868
+R00744,3,"Plats, Carta i Experiència",0.972
+R00748,0,Qualitat-Preu i Servei,0.396
+R00751,0,Qualitat-Preu i Servei,0.515
+R00752,2,"Entorn, Comarca i Excursions",0.532
+R00757,2,"Entorn, Comarca i Excursions",0.74
+R00758,3,"Plats, Carta i Experiència",0.442
+R00761,2,"Entorn, Comarca i Excursions",0.96
+R00763,3,"Plats, Carta i Experiència",0.684
+R00767,3,"Plats, Carta i Experiència",0.957
+R00773,2,"Entorn, Comarca i Excursions",0.77
+R00775,2,"Entorn, Comarca i Excursions",0.922
+R00785,2,"Entorn, Comarca i Excursions",0.935
+R00789,0,Qualitat-Preu i Servei,0.585
+R00796,3,"Plats, Carta i Experiència",0.546
+R00804,2,"Entorn, Comarca i Excursions",0.624
+R00806,0,Qualitat-Preu i Servei,0.613
+R00810,2,"Entorn, Comarca i Excursions",0.697
+R00811,3,"Plats, Carta i Experiència",0.589
+R00822,3,"Plats, Carta i Experiència",0.922
+R00832,3,"Plats, Carta i Experiència",0.586
+R00836,2,"Entorn, Comarca i Excursions",0.93
+R00844,3,"Plats, Carta i Experiència",0.511
+R00846,2,"Entorn, Comarca i Excursions",0.741
+R00853,3,"Plats, Carta i Experiència",0.909
+R00854,3,"Plats, Carta i Experiència",0.511
+R00862,2,"Entorn, Comarca i Excursions",0.94
+R00863,3,"Plats, Carta i Experiència",0.455
+R00864,2,"Entorn, Comarca i Excursions",0.581
+R00865,2,"Entorn, Comarca i Excursions",0.97
+R00866,3,"Plats, Carta i Experiència",0.827
+R00867,3,"Plats, Carta i Experiència",0.87
+R00870,3,"Plats, Carta i Experiència",0.419
+R00872,2,"Entorn, Comarca i Excursions",0.871
+R00886,3,"Plats, Carta i Experiència",0.532
+R00890,1,Cuina Tradicional i Brasa,0.869
+R00892,2,"Entorn, Comarca i Excursions",0.959
+R00894,3,"Plats, Carta i Experiència",0.429
+R00913,3,"Plats, Carta i Experiència",0.886
+R00917,2,"Entorn, Comarca i Excursions",0.933
+R00926,3,"Plats, Carta i Experiència",0.644
+R00934,2,"Entorn, Comarca i Excursions",0.87
+R00936,0,Qualitat-Preu i Servei,0.652
+R00937,2,"Entorn, Comarca i Excursions",0.541
+R00941,1,Cuina Tradicional i Brasa,0.849
+R00943,1,Cuina Tradicional i Brasa,0.438
+R00955,0,Qualitat-Preu i Servei,0.886
+R00956,3,"Plats, Carta i Experiència",0.615
+R00960,2,"Entorn, Comarca i Excursions",0.704
+R00961,3,"Plats, Carta i Experiència",0.738
+R00962,2,"Entorn, Comarca i Excursions",0.694
+R00964,1,Cuina Tradicional i Brasa,0.784
+R00966,3,"Plats, Carta i Experiència",0.951
+R00971,3,"Plats, Carta i Experiència",0.347
+R00977,2,"Entorn, Comarca i Excursions",0.536
+R00980,2,"Entorn, Comarca i Excursions",0.945
+R00982,0,Qualitat-Preu i Servei,0.945
+R00987,2,"Entorn, Comarca i Excursions",0.704
+R00990,2,"Entorn, Comarca i Excursions",0.93
+R00995,2,"Entorn, Comarca i Excursions",0.902
+R00996,3,"Plats, Carta i Experiència",0.443
+R00998,2,"Entorn, Comarca i Excursions",0.817
+R00999,0,Qualitat-Preu i Servei,0.486
+R01008,2,"Entorn, Comarca i Excursions",0.658
+R01011,2,"Entorn, Comarca i Excursions",0.613
+R01016,2,"Entorn, Comarca i Excursions",0.61
+R01019,3,"Plats, Carta i Experiència",0.741
+R01025,0,Qualitat-Preu i Servei,0.25
+R01028,1,Cuina Tradicional i Brasa,0.848
+R01029,3,"Plats, Carta i Experiència",0.711
+R01032,3,"Plats, Carta i Experiència",0.522
+R01034,2,"Entorn, Comarca i Excursions",0.797
+R01036,0,Qualitat-Preu i Servei,0.539
+R01037,0,Qualitat-Preu i Servei,0.738
+R01057,2,"Entorn, Comarca i Excursions",0.788
+R01061,2,"Entorn, Comarca i Excursions",0.789
+R01109,2,"Entorn, Comarca i Excursions",0.464
+R01111,0,Qualitat-Preu i Servei,0.912
+R01112,2,"Entorn, Comarca i Excursions",0.631
+R01114,2,"Entorn, Comarca i Excursions",0.486
+R01115,0,Qualitat-Preu i Servei,0.936
+R01118,3,"Plats, Carta i Experiència",0.94
+R01126,3,"Plats, Carta i Experiència",0.89
+R01130,2,"Entorn, Comarca i Excursions",0.541
+R01167,3,"Plats, Carta i Experiència",0.695
+R01169,3,"Plats, Carta i Experiència",0.867
+R01170,0,Qualitat-Preu i Servei,0.83
+R01172,3,"Plats, Carta i Experiència",0.962
+R01181,2,"Entorn, Comarca i Excursions",0.923
+R01186,2,"Entorn, Comarca i Excursions",0.847
+R01189,3,"Plats, Carta i Experiència",0.905
+R01191,2,"Entorn, Comarca i Excursions",0.561
+R01195,0,Qualitat-Preu i Servei,0.745
+R01198,0,Qualitat-Preu i Servei,0.807
+R01200,2,"Entorn, Comarca i Excursions",0.493
+R01205,2,"Entorn, Comarca i Excursions",0.665
+R01206,2,"Entorn, Comarca i Excursions",0.976
+R01210,1,Cuina Tradicional i Brasa,0.793
+R01214,3,"Plats, Carta i Experiència",0.499
+R01217,3,"Plats, Carta i Experiència",0.539
+R01218,2,"Entorn, Comarca i Excursions",0.962
+R01219,3,"Plats, Carta i Experiència",0.944
+R01221,2,"Entorn, Comarca i Excursions",0.633
+R01234,3,"Plats, Carta i Experiència",0.969
+R01236,2,"Entorn, Comarca i Excursions",0.934
+R01243,3,"Plats, Carta i Experiència",0.956
+R01254,2,"Entorn, Comarca i Excursions",0.913
+R01258,2,"Entorn, Comarca i Excursions",0.881
+R01267,2,"Entorn, Comarca i Excursions",0.61
+R01270,0,Qualitat-Preu i Servei,0.585
+R01271,3,"Plats, Carta i Experiència",0.569
+R01293,3,"Plats, Carta i Experiència",0.739
+R01296,3,"Plats, Carta i Experiència",0.606
+R01301,3,"Plats, Carta i Experiència",0.477
+R01303,2,"Entorn, Comarca i Excursions",0.705
+R01305,3,"Plats, Carta i Experiència",0.508
+R01308,3,"Plats, Carta i Experiència",0.393
+R01310,2,"Entorn, Comarca i Excursions",0.639
+R01316,2,"Entorn, Comarca i Excursions",0.738
+R01331,3,"Plats, Carta i Experiència",0.636
+R01334,3,"Plats, Carta i Experiència",0.934
+R01345,2,"Entorn, Comarca i Excursions",0.724
+R01351,2,"Entorn, Comarca i Excursions",0.948
+R01357,0,Qualitat-Preu i Servei,0.718
+R01360,3,"Plats, Carta i Experiència",0.632
+R01364,0,Qualitat-Preu i Servei,0.516
+R01365,3,"Plats, Carta i Experiència",0.902
+R01368,2,"Entorn, Comarca i Excursions",0.932
+R01369,3,"Plats, Carta i Experiència",0.581
+R01371,3,"Plats, Carta i Experiència",0.549
+R01375,3,"Plats, Carta i Experiència",0.567
+R01382,3,"Plats, Carta i Experiència",0.8
+R01388,0,Qualitat-Preu i Servei,0.657
+R01390,2,"Entorn, Comarca i Excursions",0.889
+R01391,3,"Plats, Carta i Experiència",0.727
+R01392,2,"Entorn, Comarca i Excursions",0.955
+R01400,0,Qualitat-Preu i Servei,0.681
+R01401,0,Qualitat-Preu i Servei,0.525
+R01407,2,"Entorn, Comarca i Excursions",0.764
+R01412,2,"Entorn, Comarca i Excursions",0.847
+R01414,2,"Entorn, Comarca i Excursions",0.457
+R01417,2,"Entorn, Comarca i Excursions",0.833
+R01424,1,Cuina Tradicional i Brasa,0.888
+R01428,2,"Entorn, Comarca i Excursions",0.921
+R01441,2,"Entorn, Comarca i Excursions",0.658
+R01445,2,"Entorn, Comarca i Excursions",0.568
+R01447,2,"Entorn, Comarca i Excursions",0.717
+R01448,3,"Plats, Carta i Experiència",0.639
+R01449,2,"Entorn, Comarca i Excursions",0.974
+R01450,2,"Entorn, Comarca i Excursions",0.514
+R01458,3,"Plats, Carta i Experiència",0.525
+R01471,2,"Entorn, Comarca i Excursions",0.805
+R01480,3,"Plats, Carta i Experiència",0.543
+R01521,0,Qualitat-Preu i Servei,0.67
+R01523,3,"Plats, Carta i Experiència",0.65
+R01526,2,"Entorn, Comarca i Excursions",0.93
+R01529,2,"Entorn, Comarca i Excursions",0.948
+R01533,3,"Plats, Carta i Experiència",0.532
+R01545,2,"Entorn, Comarca i Excursions",0.641
+R01557,2,"Entorn, Comarca i Excursions",0.653
+R01564,3,"Plats, Carta i Experiència",0.731
+R01581,2,"Entorn, Comarca i Excursions",0.573
+R01586,3,"Plats, Carta i Experiència",0.797
+R01589,2,"Entorn, Comarca i Excursions",0.639
+R01596,0,Qualitat-Preu i Servei,0.864
+R01605,2,"Entorn, Comarca i Excursions",0.532
+R01607,3,"Plats, Carta i Experiència",0.739
+R01621,2,"Entorn, Comarca i Excursions",0.889
+R01626,3,"Plats, Carta i Experiència",0.711
+R01634,3,"Plats, Carta i Experiència",0.952
+R01636,1,Cuina Tradicional i Brasa,0.75
+R01637,0,Qualitat-Preu i Servei,0.599
+R01639,3,"Plats, Carta i Experiència",0.697
+R01640,2,"Entorn, Comarca i Excursions",0.941
+R01647,2,"Entorn, Comarca i Excursions",0.807
+R01662,0,Qualitat-Preu i Servei,0.746
+R01670,0,Qualitat-Preu i Servei,0.648
+R01671,2,"Entorn, Comarca i Excursions",0.641
+R01672,3,"Plats, Carta i Experiència",0.964
+R01686,2,"Entorn, Comarca i Excursions",0.678
+R01689,0,Qualitat-Preu i Servei,0.923
+R01692,3,"Plats, Carta i Experiència",0.675
+R01698,3,"Plats, Carta i Experiència",0.928
+R01700,2,"Entorn, Comarca i Excursions",0.461
+R01702,2,"Entorn, Comarca i Excursions",0.913
+R01703,0,Qualitat-Preu i Servei,0.507
+R01706,2,"Entorn, Comarca i Excursions",0.942
+R01707,3,"Plats, Carta i Experiència",0.951
+R01712,2,"Entorn, Comarca i Excursions",0.521
+R01713,0,Qualitat-Preu i Servei,0.95
+R01732,2,"Entorn, Comarca i Excursions",0.803
+R01736,1,Cuina Tradicional i Brasa,0.79
+R01742,2,"Entorn, Comarca i Excursions",0.787
+R01749,0,Qualitat-Preu i Servei,0.616
+R01750,3,"Plats, Carta i Experiència",0.501
+R01752,2,"Entorn, Comarca i Excursions",0.663
+R01757,1,Cuina Tradicional i Brasa,0.575
+R01758,2,"Entorn, Comarca i Excursions",0.96
+R01764,0,Qualitat-Preu i Servei,0.473
+R01780,3,"Plats, Carta i Experiència",0.911
+R01783,2,"Entorn, Comarca i Excursions",0.87
+R01787,3,"Plats, Carta i Experiència",0.441
+R01788,0,Qualitat-Preu i Servei,0.576
+R01792,3,"Plats, Carta i Experiència",0.296
+R01797,1,Cuina Tradicional i Brasa,0.553
+R01806,0,Qualitat-Preu i Servei,0.87
+R01808,3,"Plats, Carta i Experiència",0.54
+R01818,0,Qualitat-Preu i Servei,0.975
+R01826,2,"Entorn, Comarca i Excursions",0.585
+R01829,2,"Entorn, Comarca i Excursions",0.544
+R01833,0,Qualitat-Preu i Servei,0.524
+R01835,3,"Plats, Carta i Experiència",0.934
+R01837,2,"Entorn, Comarca i Excursions",0.945
+R01838,3,"Plats, Carta i Experiència",0.516
+R01848,2,"Entorn, Comarca i Excursions",0.949
+R01860,0,Qualitat-Preu i Servei,0.635
+R01863,2,"Entorn, Comarca i Excursions",0.565
+R01870,1,Cuina Tradicional i Brasa,0.778
+R01875,3,"Plats, Carta i Experiència",0.953
+R01883,3,"Plats, Carta i Experiència",0.623
+R01889,0,Qualitat-Preu i Servei,0.943
+R01895,2,"Entorn, Comarca i Excursions",0.845
+R01898,2,"Entorn, Comarca i Excursions",0.536
+R01899,3,"Plats, Carta i Experiència",0.804
+R01904,2,"Entorn, Comarca i Excursions",0.873
+R01905,2,"Entorn, Comarca i Excursions",0.696
+R01908,0,Qualitat-Preu i Servei,0.25
+R01909,1,Cuina Tradicional i Brasa,0.392
+R01916,3,"Plats, Carta i Experiència",0.679
+R01920,2,"Entorn, Comarca i Excursions",0.844
+R01923,2,"Entorn, Comarca i Excursions",0.944
+R01930,1,Cuina Tradicional i Brasa,0.732
+R01934,2,"Entorn, Comarca i Excursions",0.913
+R01936,0,Qualitat-Preu i Servei,0.522
+R01938,0,Qualitat-Preu i Servei,0.827
+R01939,2,"Entorn, Comarca i Excursions",0.571
+R01946,2,"Entorn, Comarca i Excursions",0.945
+R01949,1,Cuina Tradicional i Brasa,0.504
+R01952,3,"Plats, Carta i Experiència",0.596
+R01971,0,Qualitat-Preu i Servei,0.618
+R01972,2,"Entorn, Comarca i Excursions",0.757
+R01980,2,"Entorn, Comarca i Excursions",0.871
+R01986,1,Cuina Tradicional i Brasa,0.6
+R01991,1,Cuina Tradicional i Brasa,0.902
+R01993,3,"Plats, Carta i Experiència",0.609
+R01998,1,Cuina Tradicional i Brasa,0.873
+R01999,1,Cuina Tradicional i Brasa,0.437
+R02002,0,Qualitat-Preu i Servei,0.787
+R02005,2,"Entorn, Comarca i Excursions",0.58
+R02016,2,"Entorn, Comarca i Excursions",0.688
+R02018,2,"Entorn, Comarca i Excursions",0.753
+R02021,3,"Plats, Carta i Experiència",0.452
+R02030,0,Qualitat-Preu i Servei,0.56
+R02043,2,"Entorn, Comarca i Excursions",0.885
+R02047,3,"Plats, Carta i Experiència",0.553
+R02058,1,Cuina Tradicional i Brasa,0.623
+R02059,0,Qualitat-Preu i Servei,0.477
+R02061,2,"Entorn, Comarca i Excursions",0.565
+R02066,3,"Plats, Carta i Experiència",0.478
+R02067,1,Cuina Tradicional i Brasa,0.469
+R02073,3,"Plats, Carta i Experiència",0.841
+R02075,1,Cuina Tradicional i Brasa,0.914
+R02081,0,Qualitat-Preu i Servei,0.887
+R02082,2,"Entorn, Comarca i Excursions",0.572
+R02086,3,"Plats, Carta i Experiència",0.735
+R02088,3,"Plats, Carta i Experiència",0.903
+R02089,3,"Plats, Carta i Experiència",0.744
+R02092,2,"Entorn, Comarca i Excursions",0.804
+R02109,3,"Plats, Carta i Experiència",0.766
+R02118,3,"Plats, Carta i Experiència",0.644
+R02122,2,"Entorn, Comarca i Excursions",0.935
+R02125,0,Qualitat-Preu i Servei,0.531
+R02126,2,"Entorn, Comarca i Excursions",0.885
+R02128,3,"Plats, Carta i Experiència",0.954
+R02131,3,"Plats, Carta i Experiència",0.838
+R02132,2,"Entorn, Comarca i Excursions",0.808
+R02134,2,"Entorn, Comarca i Excursions",0.385
+R02143,1,Cuina Tradicional i Brasa,0.5
+R02145,3,"Plats, Carta i Experiència",0.724
+R02146,2,"Entorn, Comarca i Excursions",0.643
+R02150,2,"Entorn, Comarca i Excursions",0.666
+R02153,2,"Entorn, Comarca i Excursions",0.782
+R02155,3,"Plats, Carta i Experiència",0.752
+R02160,3,"Plats, Carta i Experiència",0.375
+R02165,2,"Entorn, Comarca i Excursions",0.562
+R02169,3,"Plats, Carta i Experiència",0.683
+R02170,3,"Plats, Carta i Experiència",0.656
+R02171,2,"Entorn, Comarca i Excursions",0.635
+R02174,3,"Plats, Carta i Experiència",0.577
+R02176,2,"Entorn, Comarca i Excursions",0.89
+R02177,1,Cuina Tradicional i Brasa,0.485
+R02185,0,Qualitat-Preu i Servei,0.449
+R02202,3,"Plats, Carta i Experiència",0.948
+R02203,2,"Entorn, Comarca i Excursions",0.811
+R02205,2,"Entorn, Comarca i Excursions",0.585
+R02206,2,"Entorn, Comarca i Excursions",0.616
+R02213,3,"Plats, Carta i Experiència",0.378
+R02218,3,"Plats, Carta i Experiència",0.941
+R02220,2,"Entorn, Comarca i Excursions",0.922
+R02223,2,"Entorn, Comarca i Excursions",0.579
+R02228,2,"Entorn, Comarca i Excursions",0.714
+R02236,2,"Entorn, Comarca i Excursions",0.584
+R02242,3,"Plats, Carta i Experiència",0.707
+R02245,3,"Plats, Carta i Experiència",0.87
+R02252,2,"Entorn, Comarca i Excursions",0.902
+R02253,2,"Entorn, Comarca i Excursions",0.943
+R02254,1,Cuina Tradicional i Brasa,0.43
+R02257,2,"Entorn, Comarca i Excursions",0.914
+R02259,3,"Plats, Carta i Experiència",0.684
+R02261,2,"Entorn, Comarca i Excursions",0.522
+R02264,2,"Entorn, Comarca i Excursions",0.945
+R02269,3,"Plats, Carta i Experiència",0.594
+R02272,2,"Entorn, Comarca i Excursions",0.866
+R02280,3,"Plats, Carta i Experiència",0.938
+R02285,2,"Entorn, Comarca i Excursions",0.842
+R02294,2,"Entorn, Comarca i Excursions",0.513
+R02298,3,"Plats, Carta i Experiència",0.655
+R02300,2,"Entorn, Comarca i Excursions",0.615
+R02301,0,Qualitat-Preu i Servei,0.507
+R02307,2,"Entorn, Comarca i Excursions",0.517
+R02312,3,"Plats, Carta i Experiència",0.873
+R02313,2,"Entorn, Comarca i Excursions",0.623
+R02314,2,"Entorn, Comarca i Excursions",0.6
+R02323,2,"Entorn, Comarca i Excursions",0.717
+R02329,0,Qualitat-Preu i Servei,0.88
+R02330,0,Qualitat-Preu i Servei,0.685
+R02345,2,"Entorn, Comarca i Excursions",0.664
+R02354,2,"Entorn, Comarca i Excursions",0.719
+R02372,3,"Plats, Carta i Experiència",0.634
+R02373,2,"Entorn, Comarca i Excursions",0.566
+R02377,2,"Entorn, Comarca i Excursions",0.567
+R02398,2,"Entorn, Comarca i Excursions",0.843
+R02406,3,"Plats, Carta i Experiència",0.364
+R02408,3,"Plats, Carta i Experiència",0.944
+R02413,3,"Plats, Carta i Experiència",0.934
+R02427,1,Cuina Tradicional i Brasa,0.492
+R02441,0,Qualitat-Preu i Servei,0.609
+R02443,2,"Entorn, Comarca i Excursions",0.569
+R02445,3,"Plats, Carta i Experiència",0.922
+R02446,2,"Entorn, Comarca i Excursions",0.94
+R02451,3,"Plats, Carta i Experiència",0.936
+R02456,2,"Entorn, Comarca i Excursions",0.92
+R02463,2,"Entorn, Comarca i Excursions",0.587
+R02470,2,"Entorn, Comarca i Excursions",0.638
+R02484,3,"Plats, Carta i Experiència",0.517
+R02490,2,"Entorn, Comarca i Excursions",0.792
+R02493,2,"Entorn, Comarca i Excursions",0.419
+R02498,2,"Entorn, Comarca i Excursions",0.902
+R02509,3,"Plats, Carta i Experiència",0.477
+R02518,2,"Entorn, Comarca i Excursions",0.624
+R02522,1,Cuina Tradicional i Brasa,0.511
+R02545,3,"Plats, Carta i Experiència",0.902
+R02547,3,"Plats, Carta i Experiència",0.608
+R02550,1,Cuina Tradicional i Brasa,0.849
+R02554,2,"Entorn, Comarca i Excursions",0.475
+R02570,2,"Entorn, Comarca i Excursions",0.511
+R02571,3,"Plats, Carta i Experiència",0.532
+R02576,2,"Entorn, Comarca i Excursions",0.435
+R02583,3,"Plats, Carta i Experiència",0.953
+R02589,2,"Entorn, Comarca i Excursions",0.501
+R02595,3,"Plats, Carta i Experiència",0.964
+R02601,2,"Entorn, Comarca i Excursions",0.922
+R02605,0,Qualitat-Preu i Servei,0.25
+R02609,3,"Plats, Carta i Experiència",0.888
+R02612,2,"Entorn, Comarca i Excursions",0.951
+R02621,3,"Plats, Carta i Experiència",0.546
+R02622,2,"Entorn, Comarca i Excursions",0.607
+R02623,2,"Entorn, Comarca i Excursions",0.352
+R02634,0,Qualitat-Preu i Servei,0.865
+R02635,2,"Entorn, Comarca i Excursions",0.502
+R02637,0,Qualitat-Preu i Servei,0.44
+R02642,3,"Plats, Carta i Experiència",0.935
+R02644,2,"Entorn, Comarca i Excursions",0.514
+R02659,2,"Entorn, Comarca i Excursions",0.585
+R02672,2,"Entorn, Comarca i Excursions",0.536
+R02673,3,"Plats, Carta i Experiència",0.913
+R02674,3,"Plats, Carta i Experiència",0.45
+R02677,3,"Plats, Carta i Experiència",0.86
+R02682,1,Cuina Tradicional i Brasa,0.936
+R02687,3,"Plats, Carta i Experiència",0.504
+R02689,2,"Entorn, Comarca i Excursions",0.962
+R02696,2,"Entorn, Comarca i Excursions",0.935
+R02699,0,Qualitat-Preu i Servei,0.25
+R02701,0,Qualitat-Preu i Servei,0.645
+R02709,3,"Plats, Carta i Experiència",0.497
+R02727,3,"Plats, Carta i Experiència",0.511
+R02730,3,"Plats, Carta i Experiència",0.612
+R02732,2,"Entorn, Comarca i Excursions",0.715
+R02734,0,Qualitat-Preu i Servei,0.555
+R02736,2,"Entorn, Comarca i Excursions",0.936
+R02754,3,"Plats, Carta i Experiència",0.493
+R02759,3,"Plats, Carta i Experiència",0.713
+R02763,3,"Plats, Carta i Experiència",0.92
+R02765,3,"Plats, Carta i Experiència",0.966
+R02771,2,"Entorn, Comarca i Excursions",0.848
+R02775,2,"Entorn, Comarca i Excursions",0.779
+R02782,0,Qualitat-Preu i Servei,0.624
+R02786,1,Cuina Tradicional i Brasa,0.625
+R02799,2,"Entorn, Comarca i Excursions",0.939
+R02802,3,"Plats, Carta i Experiència",0.922
+R02809,3,"Plats, Carta i Experiència",0.706
+R02816,3,"Plats, Carta i Experiència",0.959
+R02821,1,Cuina Tradicional i Brasa,0.497
+R02823,2,"Entorn, Comarca i Excursions",0.601
+R02824,2,"Entorn, Comarca i Excursions",0.943
+R02843,2,"Entorn, Comarca i Excursions",0.358
+R02845,3,"Plats, Carta i Experiència",0.766
+R02850,0,Qualitat-Preu i Servei,0.944
+R02852,2,"Entorn, Comarca i Excursions",0.486
+R02854,2,"Entorn, Comarca i Excursions",0.934
+R02855,3,"Plats, Carta i Experiència",0.449
+R02856,2,"Entorn, Comarca i Excursions",0.803
+R02860,2,"Entorn, Comarca i Excursions",0.577
+R02867,3,"Plats, Carta i Experiència",0.845
+R02873,2,"Entorn, Comarca i Excursions",0.498
+R02876,3,"Plats, Carta i Experiència",0.743
+R02879,2,"Entorn, Comarca i Excursions",0.726
+R02880,3,"Plats, Carta i Experiència",0.754
+R02881,1,Cuina Tradicional i Brasa,0.648
+R02882,3,"Plats, Carta i Experiència",0.888
+R02887,3,"Plats, Carta i Experiència",0.923
+R02888,2,"Entorn, Comarca i Excursions",0.891
+R02901,1,Cuina Tradicional i Brasa,0.921
+R02907,2,"Entorn, Comarca i Excursions",0.51
+R02908,3,"Plats, Carta i Experiència",0.534
+R02912,2,"Entorn, Comarca i Excursions",0.575
+R02914,2,"Entorn, Comarca i Excursions",0.489
+R02915,2,"Entorn, Comarca i Excursions",0.934
+R02921,3,"Plats, Carta i Experiència",0.4
+R02926,2,"Entorn, Comarca i Excursions",0.517
+R02929,2,"Entorn, Comarca i Excursions",0.616
+R02930,3,"Plats, Carta i Experiència",0.679
+R02933,3,"Plats, Carta i Experiència",0.945
+R02946,2,"Entorn, Comarca i Excursions",0.913
+R02949,2,"Entorn, Comarca i Excursions",0.626
+R02955,2,"Entorn, Comarca i Excursions",0.644
+R02957,0,Qualitat-Preu i Servei,0.845
+R02961,2,"Entorn, Comarca i Excursions",0.534
+R02962,0,Qualitat-Preu i Servei,0.384
+R02965,3,"Plats, Carta i Experiència",0.847
+R02967,3,"Plats, Carta i Experiència",0.61
+R02975,0,Qualitat-Preu i Servei,0.8
+R02983,2,"Entorn, Comarca i Excursions",0.754
+R02984,1,Cuina Tradicional i Brasa,0.784
+R02990,0,Qualitat-Preu i Servei,0.628
+R02991,3,"Plats, Carta i Experiència",0.537
+R03002,3,"Plats, Carta i Experiència",0.596
+R03006,3,"Plats, Carta i Experiència",0.665
+R03007,2,"Entorn, Comarca i Excursions",0.385
+R03014,0,Qualitat-Preu i Servei,0.764
+R03019,3,"Plats, Carta i Experiència",0.584
+R03023,2,"Entorn, Comarca i Excursions",0.639
+R03024,3,"Plats, Carta i Experiència",0.957
+R03025,2,"Entorn, Comarca i Excursions",0.904
+R03031,3,"Plats, Carta i Experiència",0.841
+R03044,2,"Entorn, Comarca i Excursions",0.552
+R03050,3,"Plats, Carta i Experiència",0.512
+R03052,0,Qualitat-Preu i Servei,0.523
+R03055,3,"Plats, Carta i Experiència",0.646
+R03066,2,"Entorn, Comarca i Excursions",0.458
+R03069,3,"Plats, Carta i Experiència",0.898
+R03074,2,"Entorn, Comarca i Excursions",0.836
+R03079,0,Qualitat-Preu i Servei,0.487
+R03084,0,Qualitat-Preu i Servei,0.554
+R03086,2,"Entorn, Comarca i Excursions",0.664
+R03089,2,"Entorn, Comarca i Excursions",0.563
+R03091,3,"Plats, Carta i Experiència",0.952
+R03094,2,"Entorn, Comarca i Excursions",0.489
+R03104,3,"Plats, Carta i Experiència",0.503
+R03107,3,"Plats, Carta i Experiència",0.846
+R03110,3,"Plats, Carta i Experiència",0.906
+R03113,2,"Entorn, Comarca i Excursions",0.872
+R03115,2,"Entorn, Comarca i Excursions",0.726
+R03116,3,"Plats, Carta i Experiència",0.867
+R03122,2,"Entorn, Comarca i Excursions",0.668
+R03124,2,"Entorn, Comarca i Excursions",0.82
+R03126,3,"Plats, Carta i Experiència",0.941
+R03132,2,"Entorn, Comarca i Excursions",0.627
+R03139,2,"Entorn, Comarca i Excursions",0.773
+R03140,3,"Plats, Carta i Experiència",0.524
+R03142,0,Qualitat-Preu i Servei,0.644
+R03149,3,"Plats, Carta i Experiència",0.75
+R03152,1,Cuina Tradicional i Brasa,0.891
+R03163,2,"Entorn, Comarca i Excursions",0.772
+R03164,2,"Entorn, Comarca i Excursions",0.499
+R03168,0,Qualitat-Preu i Servei,0.542
+R03178,2,"Entorn, Comarca i Excursions",0.761
+R03184,0,Qualitat-Preu i Servei,0.673
+R03186,2,"Entorn, Comarca i Excursions",0.743
+R03191,3,"Plats, Carta i Experiència",0.646
+R03193,2,"Entorn, Comarca i Excursions",0.474
+R03195,2,"Entorn, Comarca i Excursions",0.51
+R03201,2,"Entorn, Comarca i Excursions",0.579
+R03207,2,"Entorn, Comarca i Excursions",0.763
+R03211,2,"Entorn, Comarca i Excursions",0.953
+R03216,0,Qualitat-Preu i Servei,0.959
+R03219,2,"Entorn, Comarca i Excursions",0.873
+R03222,3,"Plats, Carta i Experiència",0.398
+R03224,2,"Entorn, Comarca i Excursions",0.891
+R03225,0,Qualitat-Preu i Servei,0.54
+R03227,3,"Plats, Carta i Experiència",0.418
+R03237,2,"Entorn, Comarca i Excursions",0.517
+R03238,0,Qualitat-Preu i Servei,0.976
+R03239,3,"Plats, Carta i Experiència",0.787
+R03242,2,"Entorn, Comarca i Excursions",0.801
+R03249,3,"Plats, Carta i Experiència",0.572
+R03257,2,"Entorn, Comarca i Excursions",0.581
+R03258,0,Qualitat-Preu i Servei,0.538
+R03282,2,"Entorn, Comarca i Excursions",0.724
+R03287,0,Qualitat-Preu i Servei,0.796
+R03289,3,"Plats, Carta i Experiència",0.514
+R03290,2,"Entorn, Comarca i Excursions",0.589
+R03292,2,"Entorn, Comarca i Excursions",0.527
+R03294,3,"Plats, Carta i Experiència",0.892
+R03296,3,"Plats, Carta i Experiència",0.52
+R03308,2,"Entorn, Comarca i Excursions",0.615
+R03312,3,"Plats, Carta i Experiència",0.805
+R03313,3,"Plats, Carta i Experiència",0.588
+R03319,3,"Plats, Carta i Experiència",0.592
+R03320,2,"Entorn, Comarca i Excursions",0.811
+R03325,2,"Entorn, Comarca i Excursions",0.959
+R03330,3,"Plats, Carta i Experiència",0.948
+R03331,2,"Entorn, Comarca i Excursions",0.573
+R03332,2,"Entorn, Comarca i Excursions",0.613
+R03336,3,"Plats, Carta i Experiència",0.934
+R03347,2,"Entorn, Comarca i Excursions",0.954
+R03352,0,Qualitat-Preu i Servei,0.302
+R03354,1,Cuina Tradicional i Brasa,0.668
+R03358,2,"Entorn, Comarca i Excursions",0.641
+R03363,0,Qualitat-Preu i Servei,0.453
+R03365,2,"Entorn, Comarca i Excursions",0.593
+R03369,2,"Entorn, Comarca i Excursions",0.921
+R03370,2,"Entorn, Comarca i Excursions",0.397
+R03386,2,"Entorn, Comarca i Excursions",0.501
+R03393,2,"Entorn, Comarca i Excursions",0.574
+R03403,3,"Plats, Carta i Experiència",0.884
+R03404,2,"Entorn, Comarca i Excursions",0.507
+R03409,3,"Plats, Carta i Experiència",0.904
+R03418,2,"Entorn, Comarca i Excursions",0.687
+R03423,3,"Plats, Carta i Experiència",0.857
+R03434,2,"Entorn, Comarca i Excursions",0.704
+R03445,2,"Entorn, Comarca i Excursions",0.565
+R03450,2,"Entorn, Comarca i Excursions",0.518
+R03451,3,"Plats, Carta i Experiència",0.921
+R03459,2,"Entorn, Comarca i Excursions",0.61
+R03464,2,"Entorn, Comarca i Excursions",0.536
+R03466,2,"Entorn, Comarca i Excursions",0.915
+R03467,3,"Plats, Carta i Experiència",0.503
+R03469,0,Qualitat-Preu i Servei,0.947
+R03470,3,"Plats, Carta i Experiència",0.922
+R03473,2,"Entorn, Comarca i Excursions",0.785
+R03479,2,"Entorn, Comarca i Excursions",0.761
+R03480,3,"Plats, Carta i Experiència",0.445
+R03486,1,Cuina Tradicional i Brasa,0.616
+R03487,3,"Plats, Carta i Experiència",0.578
+R03497,3,"Plats, Carta i Experiència",0.733
+R03512,3,"Plats, Carta i Experiència",0.954
+R03513,2,"Entorn, Comarca i Excursions",0.381
+R03515,2,"Entorn, Comarca i Excursions",0.847
+R03518,1,Cuina Tradicional i Brasa,0.746
+R03523,3,"Plats, Carta i Experiència",0.704
+R03531,1,Cuina Tradicional i Brasa,0.812
+R03534,0,Qualitat-Preu i Servei,0.796
+R03537,0,Qualitat-Preu i Servei,0.583
+R03546,3,"Plats, Carta i Experiència",0.824
+R03549,3,"Plats, Carta i Experiència",0.69
+R03553,3,"Plats, Carta i Experiència",0.903
+R03557,3,"Plats, Carta i Experiència",0.887
+R03558,2,"Entorn, Comarca i Excursions",0.886
+R03563,3,"Plats, Carta i Experiència",0.61
+R03564,3,"Plats, Carta i Experiència",0.565
+R03566,0,Qualitat-Preu i Servei,0.434
+R03577,3,"Plats, Carta i Experiència",0.49
+R03579,2,"Entorn, Comarca i Excursions",0.874
+R03581,2,"Entorn, Comarca i Excursions",0.577
+R03584,3,"Plats, Carta i Experiència",0.592
+R03591,3,"Plats, Carta i Experiència",0.717
+R03605,3,"Plats, Carta i Experiència",0.854
+R03607,2,"Entorn, Comarca i Excursions",0.532
+R03609,2,"Entorn, Comarca i Excursions",0.653
+R03610,2,"Entorn, Comarca i Excursions",0.926
+R03611,0,Qualitat-Preu i Servei,0.414
+R03620,3,"Plats, Carta i Experiència",0.721
+R03622,3,"Plats, Carta i Experiència",0.951
+R03631,2,"Entorn, Comarca i Excursions",0.712
+R03635,3,"Plats, Carta i Experiència",0.532
+R03636,2,"Entorn, Comarca i Excursions",0.505
+R03639,2,"Entorn, Comarca i Excursions",0.733
+R03640,3,"Plats, Carta i Experiència",0.659
+R03642,2,"Entorn, Comarca i Excursions",0.866
+R03643,0,Qualitat-Preu i Servei,0.642
+R03654,2,"Entorn, Comarca i Excursions",0.513
+R03657,0,Qualitat-Preu i Servei,0.66
+R03664,2,"Entorn, Comarca i Excursions",0.652
+R03668,3,"Plats, Carta i Experiència",0.362
+R03679,1,Cuina Tradicional i Brasa,0.81
+R03683,2,"Entorn, Comarca i Excursions",0.821
+R03688,3,"Plats, Carta i Experiència",0.45
+R03691,1,Cuina Tradicional i Brasa,0.567
+R03694,0,Qualitat-Preu i Servei,0.867
+R03696,2,"Entorn, Comarca i Excursions",0.643
+R03701,2,"Entorn, Comarca i Excursions",0.89
+R03703,3,"Plats, Carta i Experiència",0.507
+R03707,3,"Plats, Carta i Experiència",0.904
+R03708,0,Qualitat-Preu i Servei,0.531
+R03710,2,"Entorn, Comarca i Excursions",0.536
+R03713,0,Qualitat-Preu i Servei,0.753
+R03718,3,"Plats, Carta i Experiència",0.672
+R03719,2,"Entorn, Comarca i Excursions",0.607
+R03727,1,Cuina Tradicional i Brasa,0.948
+R03728,2,"Entorn, Comarca i Excursions",0.42
+R03730,0,Qualitat-Preu i Servei,0.394
+R03743,3,"Plats, Carta i Experiència",0.908
+R03746,2,"Entorn, Comarca i Excursions",0.749
+R03758,0,Qualitat-Preu i Servei,0.889
+R03761,2,"Entorn, Comarca i Excursions",0.555
+R03766,2,"Entorn, Comarca i Excursions",0.613
+R03769,3,"Plats, Carta i Experiència",0.565
+R03774,2,"Entorn, Comarca i Excursions",0.704
+R03776,2,"Entorn, Comarca i Excursions",0.559
+R03781,2,"Entorn, Comarca i Excursions",0.941
+R03784,2,"Entorn, Comarca i Excursions",0.914
+R03786,0,Qualitat-Preu i Servei,0.564
+R03792,0,Qualitat-Preu i Servei,0.61
+R03794,3,"Plats, Carta i Experiència",0.904
+R03795,2,"Entorn, Comarca i Excursions",0.947
+R03798,0,Qualitat-Preu i Servei,0.588
+R03799,3,"Plats, Carta i Experiència",0.694
+R03802,2,"Entorn, Comarca i Excursions",0.381
+R03827,2,"Entorn, Comarca i Excursions",0.559
+R03829,3,"Plats, Carta i Experiència",0.708
+R03837,3,"Plats, Carta i Experiència",0.845
+R03838,3,"Plats, Carta i Experiència",0.676
+R03841,2,"Entorn, Comarca i Excursions",0.915
+R03843,3,"Plats, Carta i Experiència",0.558
+R03844,3,"Plats, Carta i Experiència",0.659
+R03845,2,"Entorn, Comarca i Excursions",0.5
+R03858,3,"Plats, Carta i Experiència",0.586
+R03866,0,Qualitat-Preu i Servei,0.525
+R03875,2,"Entorn, Comarca i Excursions",0.936
+R03878,0,Qualitat-Preu i Servei,0.493
+R03880,3,"Plats, Carta i Experiència",0.625
+R03884,2,"Entorn, Comarca i Excursions",0.923
+R03890,2,"Entorn, Comarca i Excursions",0.794
+R03898,2,"Entorn, Comarca i Excursions",0.872
+R03904,2,"Entorn, Comarca i Excursions",0.675
+R03912,3,"Plats, Carta i Experiència",0.913
+R03916,2,"Entorn, Comarca i Excursions",0.552
+R03922,3,"Plats, Carta i Experiència",0.638
+R03930,3,"Plats, Carta i Experiència",0.791
+R03934,2,"Entorn, Comarca i Excursions",0.463
+R03939,2,"Entorn, Comarca i Excursions",0.847
+R03940,2,"Entorn, Comarca i Excursions",0.696
+R03948,3,"Plats, Carta i Experiència",0.564
+R03951,0,Qualitat-Preu i Servei,0.308
+R03962,2,"Entorn, Comarca i Excursions",0.637
+R03966,2,"Entorn, Comarca i Excursions",0.564
+R03968,2,"Entorn, Comarca i Excursions",0.439
+R03972,2,"Entorn, Comarca i Excursions",0.904
+R03975,3,"Plats, Carta i Experiència",0.628
+R03981,2,"Entorn, Comarca i Excursions",0.671
+R03982,3,"Plats, Carta i Experiència",0.802
+R04004,2,"Entorn, Comarca i Excursions",0.606
+R04005,3,"Plats, Carta i Experiència",0.43
+R04017,3,"Plats, Carta i Experiència",0.96
+R04019,2,"Entorn, Comarca i Excursions",0.844
+R04025,2,"Entorn, Comarca i Excursions",0.783
+R04028,3,"Plats, Carta i Experiència",0.546
+R04034,2,"Entorn, Comarca i Excursions",0.363
+R04057,3,"Plats, Carta i Experiència",0.422
+R04059,2,"Entorn, Comarca i Excursions",0.464
+R04062,1,Cuina Tradicional i Brasa,0.378
+R04063,1,Cuina Tradicional i Brasa,0.466
+R04065,2,"Entorn, Comarca i Excursions",0.622
+R04066,3,"Plats, Carta i Experiència",0.75
+R04075,3,"Plats, Carta i Experiència",0.965
+R04085,2,"Entorn, Comarca i Excursions",0.643
+R04090,2,"Entorn, Comarca i Excursions",0.746
+R04108,2,"Entorn, Comarca i Excursions",0.521
+R04114,3,"Plats, Carta i Experiència",0.652
+R04116,3,"Plats, Carta i Experiència",0.459
+R04128,3,"Plats, Carta i Experiència",0.646
+R04135,2,"Entorn, Comarca i Excursions",0.663
+R04140,0,Qualitat-Preu i Servei,0.885
+R04141,2,"Entorn, Comarca i Excursions",0.781
+R04171,1,Cuina Tradicional i Brasa,0.678
+R04172,2,"Entorn, Comarca i Excursions",0.804
+R04178,3,"Plats, Carta i Experiència",0.51
+R04182,3,"Plats, Carta i Experiència",0.887
+R04189,3,"Plats, Carta i Experiència",0.654
+R04191,2,"Entorn, Comarca i Excursions",0.972
+R04193,3,"Plats, Carta i Experiència",0.791
+R04195,2,"Entorn, Comarca i Excursions",0.66
+R04202,3,"Plats, Carta i Experiència",0.642
+R04204,3,"Plats, Carta i Experiència",0.508
+R04211,3,"Plats, Carta i Experiència",0.92
+R04214,3,"Plats, Carta i Experiència",0.394
+R04221,1,Cuina Tradicional i Brasa,0.81
+R04228,3,"Plats, Carta i Experiència",0.508
+R04235,3,"Plats, Carta i Experiència",0.667
+R04240,3,"Plats, Carta i Experiència",0.716
+R04243,2,"Entorn, Comarca i Excursions",0.847
+R04251,2,"Entorn, Comarca i Excursions",0.888
+R04257,2,"Entorn, Comarca i Excursions",0.941
+R04265,0,Qualitat-Preu i Servei,0.891
+R04267,2,"Entorn, Comarca i Excursions",0.914
+R04270,2,"Entorn, Comarca i Excursions",0.698
+R04275,0,Qualitat-Preu i Servei,0.871
+R04278,0,Qualitat-Preu i Servei,0.25
+R04283,3,"Plats, Carta i Experiència",0.493
+R04288,2,"Entorn, Comarca i Excursions",0.95
+R04290,3,"Plats, Carta i Experiència",0.887
+R04294,2,"Entorn, Comarca i Excursions",0.562
+R04295,2,"Entorn, Comarca i Excursions",0.753
+R04296,3,"Plats, Carta i Experiència",0.771
+R04306,2,"Entorn, Comarca i Excursions",0.548
+R04317,2,"Entorn, Comarca i Excursions",0.873
+R04333,3,"Plats, Carta i Experiència",0.71
+R04334,3,"Plats, Carta i Experiència",0.425
+R04338,2,"Entorn, Comarca i Excursions",0.905
+R04339,0,Qualitat-Preu i Servei,0.625
+R04344,3,"Plats, Carta i Experiència",0.615
+R04349,2,"Entorn, Comarca i Excursions",0.924
+R04352,1,Cuina Tradicional i Brasa,0.714
+R04353,2,"Entorn, Comarca i Excursions",0.843
+R04360,2,"Entorn, Comarca i Excursions",0.814
+R04361,1,Cuina Tradicional i Brasa,0.576
+R04363,1,Cuina Tradicional i Brasa,0.904
+R04364,3,"Plats, Carta i Experiència",0.804
+R04365,2,"Entorn, Comarca i Excursions",0.474
+R04366,2,"Entorn, Comarca i Excursions",0.922
+R04370,3,"Plats, Carta i Experiència",0.865
+R04374,2,"Entorn, Comarca i Excursions",0.623
+R04375,2,"Entorn, Comarca i Excursions",0.594
+R04378,1,Cuina Tradicional i Brasa,0.739
+R04382,2,"Entorn, Comarca i Excursions",0.617
+R04388,2,"Entorn, Comarca i Excursions",0.644
+R04390,3,"Plats, Carta i Experiència",0.423
+R04396,3,"Plats, Carta i Experiència",0.607
+R04402,3,"Plats, Carta i Experiència",0.543
+R04404,3,"Plats, Carta i Experiència",0.707
+R04408,3,"Plats, Carta i Experiència",0.556
+R04410,2,"Entorn, Comarca i Excursions",0.557
+R04411,3,"Plats, Carta i Experiència",0.546
+R04418,2,"Entorn, Comarca i Excursions",0.882
+R04419,2,"Entorn, Comarca i Excursions",0.659
+R04421,2,"Entorn, Comarca i Excursions",0.544
+R04426,2,"Entorn, Comarca i Excursions",0.954
+R04430,3,"Plats, Carta i Experiència",0.83
+R04435,0,Qualitat-Preu i Servei,0.502
+R04436,2,"Entorn, Comarca i Excursions",0.95
+R04440,0,Qualitat-Preu i Servei,0.25
+R04442,3,"Plats, Carta i Experiència",0.393
+R04447,3,"Plats, Carta i Experiència",0.409
+R04459,3,"Plats, Carta i Experiència",0.941
+R04461,3,"Plats, Carta i Experiència",0.793
+R04462,0,Qualitat-Preu i Servei,0.483
+R04463,3,"Plats, Carta i Experiència",0.561
+R04466,0,Qualitat-Preu i Servei,0.619
+R04469,3,"Plats, Carta i Experiència",0.901
+R04471,2,"Entorn, Comarca i Excursions",0.528
+R04479,3,"Plats, Carta i Experiència",0.678
+R04480,2,"Entorn, Comarca i Excursions",0.923
+R04486,2,"Entorn, Comarca i Excursions",0.946
+R04493,2,"Entorn, Comarca i Excursions",0.68
+R04500,3,"Plats, Carta i Experiència",0.46
+R04502,0,Qualitat-Preu i Servei,0.4
+R04504,3,"Plats, Carta i Experiència",0.557
+R04507,2,"Entorn, Comarca i Excursions",0.945
+R04515,3,"Plats, Carta i Experiència",0.863
+R04516,0,Qualitat-Preu i Servei,0.675
+R04517,3,"Plats, Carta i Experiència",0.803
+R04524,2,"Entorn, Comarca i Excursions",0.506
+R04528,3,"Plats, Carta i Experiència",0.869
+R04537,2,"Entorn, Comarca i Excursions",0.552
+R04539,3,"Plats, Carta i Experiència",0.855
+R04545,0,Qualitat-Preu i Servei,0.61
+R04553,3,"Plats, Carta i Experiència",0.609
+R04562,2,"Entorn, Comarca i Excursions",0.74
+R04565,3,"Plats, Carta i Experiència",0.683
+R04571,2,"Entorn, Comarca i Excursions",0.702
+R04582,3,"Plats, Carta i Experiència",0.5
+R04585,2,"Entorn, Comarca i Excursions",0.904
+R04586,3,"Plats, Carta i Experiència",0.762
+R04587,3,"Plats, Carta i Experiència",0.407
+R04597,2,"Entorn, Comarca i Excursions",0.531
+R04603,3,"Plats, Carta i Experiència",0.536
+R04604,1,Cuina Tradicional i Brasa,0.578
+R04606,0,Qualitat-Preu i Servei,0.657
+R04607,3,"Plats, Carta i Experiència",0.704
+R04624,2,"Entorn, Comarca i Excursions",0.462
+R04652,3,"Plats, Carta i Experiència",0.972
+R04659,2,"Entorn, Comarca i Excursions",0.922
+R04663,2,"Entorn, Comarca i Excursions",0.656
+R04666,0,Qualitat-Preu i Servei,0.539
+R04669,3,"Plats, Carta i Experiència",0.686
+R04673,3,"Plats, Carta i Experiència",0.526
+R04674,0,Qualitat-Preu i Servei,0.664
+R04676,0,Qualitat-Preu i Servei,0.905
+R04697,0,Qualitat-Preu i Servei,0.518
+R04698,3,"Plats, Carta i Experiència",0.582
+R04701,3,"Plats, Carta i Experiència",0.457
+R04709,2,"Entorn, Comarca i Excursions",0.808
+R04714,3,"Plats, Carta i Experiència",0.904
+R04717,3,"Plats, Carta i Experiència",0.629
+R04718,3,"Plats, Carta i Experiència",0.778
+R04733,2,"Entorn, Comarca i Excursions",0.762
+R04734,2,"Entorn, Comarca i Excursions",0.542
+R04740,3,"Plats, Carta i Experiència",0.526
+R04741,3,"Plats, Carta i Experiència",0.642
+R04744,2,"Entorn, Comarca i Excursions",0.87
+R04758,0,Qualitat-Preu i Servei,0.549
+R04776,3,"Plats, Carta i Experiència",0.684
+R04784,3,"Plats, Carta i Experiència",0.715
+R04786,0,Qualitat-Preu i Servei,0.948
+R04788,0,Qualitat-Preu i Servei,0.585
+R04797,2,"Entorn, Comarca i Excursions",0.552
+R04800,2,"Entorn, Comarca i Excursions",0.798
+R04801,0,Qualitat-Preu i Servei,0.433
+R04803,0,Qualitat-Preu i Servei,0.564
+R04804,2,"Entorn, Comarca i Excursions",0.78
+R04820,2,"Entorn, Comarca i Excursions",0.391
+R04823,3,"Plats, Carta i Experiència",0.583
+R04826,2,"Entorn, Comarca i Excursions",0.616
+R04828,2,"Entorn, Comarca i Excursions",0.935
+R04839,0,Qualitat-Preu i Servei,0.783
+R04842,3,"Plats, Carta i Experiència",0.747
+R04843,3,"Plats, Carta i Experiència",0.634
+R04849,3,"Plats, Carta i Experiència",0.566
+R04854,3,"Plats, Carta i Experiència",0.514
+R04861,0,Qualitat-Preu i Servei,0.947
+R04869,0,Qualitat-Preu i Servei,0.561
+R04873,2,"Entorn, Comarca i Excursions",0.818
+R04875,3,"Plats, Carta i Experiència",0.555
+R04876,1,Cuina Tradicional i Brasa,0.418
+R04877,2,"Entorn, Comarca i Excursions",0.44
+R04884,3,"Plats, Carta i Experiència",0.472
+R04886,3,"Plats, Carta i Experiència",0.839
+R04893,0,Qualitat-Preu i Servei,0.541
+R04898,3,"Plats, Carta i Experiència",0.97
+R04903,2,"Entorn, Comarca i Excursions",0.596
+R04908,3,"Plats, Carta i Experiència",0.556
+R04912,2,"Entorn, Comarca i Excursions",0.73
+R04917,2,"Entorn, Comarca i Excursions",0.75
+R04919,1,Cuina Tradicional i Brasa,0.806
+R04921,3,"Plats, Carta i Experiència",0.598
+R04929,0,Qualitat-Preu i Servei,0.723
+R04934,2,"Entorn, Comarca i Excursions",0.727
+R04937,3,"Plats, Carta i Experiència",0.533
+R04941,3,"Plats, Carta i Experiència",0.499
+R04942,3,"Plats, Carta i Experiència",0.81
+R04947,2,"Entorn, Comarca i Excursions",0.935
+R04966,3,"Plats, Carta i Experiència",0.733
+R04968,2,"Entorn, Comarca i Excursions",0.738
+R04969,0,Qualitat-Preu i Servei,0.809
+R04971,3,"Plats, Carta i Experiència",0.499
+R04983,3,"Plats, Carta i Experiència",0.752
+R04986,1,Cuina Tradicional i Brasa,0.89
+R04991,2,"Entorn, Comarca i Excursions",0.833
+R04992,2,"Entorn, Comarca i Excursions",0.89
+R04993,2,"Entorn, Comarca i Excursions",0.627
+R04994,3,"Plats, Carta i Experiència",0.748
+R04995,0,Qualitat-Preu i Servei,0.685
+R04999,2,"Entorn, Comarca i Excursions",0.795
+R05004,2,"Entorn, Comarca i Excursions",0.923
+R05011,3,"Plats, Carta i Experiència",0.473
+R05023,3,"Plats, Carta i Experiència",0.506
+R05024,2,"Entorn, Comarca i Excursions",0.374
+R05027,3,"Plats, Carta i Experiència",0.787
+R05029,2,"Entorn, Comarca i Excursions",0.626
+R05043,1,Cuina Tradicional i Brasa,0.413
+R05054,2,"Entorn, Comarca i Excursions",0.676
+R05055,3,"Plats, Carta i Experiència",0.749
+R05056,2,"Entorn, Comarca i Excursions",0.798
+R05058,2,"Entorn, Comarca i Excursions",0.792
+R05063,0,Qualitat-Preu i Servei,0.567
+R05064,3,"Plats, Carta i Experiència",0.524
+R05065,0,Qualitat-Preu i Servei,0.506
+R05079,3,"Plats, Carta i Experiència",0.916
+R05082,3,"Plats, Carta i Experiència",0.691
+R05085,3,"Plats, Carta i Experiència",0.496
+R05090,0,Qualitat-Preu i Servei,0.534
+R05100,2,"Entorn, Comarca i Excursions",0.952
+R05102,3,"Plats, Carta i Experiència",0.479
+R05104,2,"Entorn, Comarca i Excursions",0.847
+R05113,0,Qualitat-Preu i Servei,0.689
+R05116,2,"Entorn, Comarca i Excursions",0.943
+R05119,3,"Plats, Carta i Experiència",0.625
+R05120,3,"Plats, Carta i Experiència",0.624
+R05131,2,"Entorn, Comarca i Excursions",0.862
+R05134,3,"Plats, Carta i Experiència",0.588
+R05139,2,"Entorn, Comarca i Excursions",0.558
+R05143,1,Cuina Tradicional i Brasa,0.506
+R05145,2,"Entorn, Comarca i Excursions",0.826
+R05156,3,"Plats, Carta i Experiència",0.843
+R05158,0,Qualitat-Preu i Servei,0.942
+R05169,2,"Entorn, Comarca i Excursions",0.561
+R05182,2,"Entorn, Comarca i Excursions",0.51
+R05184,3,"Plats, Carta i Experiència",0.742
+R05201,3,"Plats, Carta i Experiència",0.619
+R05218,2,"Entorn, Comarca i Excursions",0.398
+R05224,2,"Entorn, Comarca i Excursions",0.777
+R05226,3,"Plats, Carta i Experiència",0.871
+R05227,0,Qualitat-Preu i Servei,0.771
+R05229,3,"Plats, Carta i Experiència",0.585
+R05233,1,Cuina Tradicional i Brasa,0.537
+R05241,3,"Plats, Carta i Experiència",0.697
+R05242,2,"Entorn, Comarca i Excursions",0.741
+R05244,0,Qualitat-Preu i Servei,0.625
+R05245,2,"Entorn, Comarca i Excursions",0.724
+R05248,3,"Plats, Carta i Experiència",0.432
+R05252,1,Cuina Tradicional i Brasa,0.6
+R05253,2,"Entorn, Comarca i Excursions",0.559
+R05259,2,"Entorn, Comarca i Excursions",0.636
+R05262,3,"Plats, Carta i Experiència",0.544
+R05263,0,Qualitat-Preu i Servei,0.703
+R05267,2,"Entorn, Comarca i Excursions",0.518
+R05269,3,"Plats, Carta i Experiència",0.93
+R05270,2,"Entorn, Comarca i Excursions",0.591
+R05271,1,Cuina Tradicional i Brasa,0.903
+R05275,2,"Entorn, Comarca i Excursions",0.702
+R05278,0,Qualitat-Preu i Servei,0.703
+R05279,2,"Entorn, Comarca i Excursions",0.658
+R05288,2,"Entorn, Comarca i Excursions",0.584
+R05293,0,Qualitat-Preu i Servei,0.655
+R05302,2,"Entorn, Comarca i Excursions",0.488
+R05303,3,"Plats, Carta i Experiència",0.823
+R05305,2,"Entorn, Comarca i Excursions",0.957
+R05309,0,Qualitat-Preu i Servei,0.434
+R05310,3,"Plats, Carta i Experiència",0.543
+R05315,3,"Plats, Carta i Experiència",0.475
+R05318,3,"Plats, Carta i Experiència",0.498
+R05327,2,"Entorn, Comarca i Excursions",0.567
+R05330,2,"Entorn, Comarca i Excursions",0.573
+R05333,2,"Entorn, Comarca i Excursions",0.939
+R05342,3,"Plats, Carta i Experiència",0.512
+R05345,0,Qualitat-Preu i Servei,0.592
+R05357,2,"Entorn, Comarca i Excursions",0.825
+R05358,2,"Entorn, Comarca i Excursions",0.671
+R05360,1,Cuina Tradicional i Brasa,0.651
+R05363,2,"Entorn, Comarca i Excursions",0.891
+R05368,2,"Entorn, Comarca i Excursions",0.889
+R05379,3,"Plats, Carta i Experiència",0.525
+R05382,2,"Entorn, Comarca i Excursions",0.572
+R05386,3,"Plats, Carta i Experiència",0.683
+R05394,0,Qualitat-Preu i Servei,0.52
+R05395,2,"Entorn, Comarca i Excursions",0.535
+R05400,0,Qualitat-Preu i Servei,0.657
+R05403,3,"Plats, Carta i Experiència",0.569
+R05408,1,Cuina Tradicional i Brasa,0.615
+R05411,3,"Plats, Carta i Experiència",0.895
+R05413,0,Qualitat-Preu i Servei,0.356
+R05424,3,"Plats, Carta i Experiència",0.562
+R05428,2,"Entorn, Comarca i Excursions",0.808
+R05429,3,"Plats, Carta i Experiència",0.612
+R05435,3,"Plats, Carta i Experiència",0.552
+R05441,3,"Plats, Carta i Experiència",0.637
+R05446,2,"Entorn, Comarca i Excursions",0.842
+R05451,0,Qualitat-Preu i Servei,0.432
+R05459,1,Cuina Tradicional i Brasa,0.442
+R05461,3,"Plats, Carta i Experiència",0.555
+R05462,3,"Plats, Carta i Experiència",0.575
+R05466,2,"Entorn, Comarca i Excursions",0.93
+R05469,2,"Entorn, Comarca i Excursions",0.902
+R05473,2,"Entorn, Comarca i Excursions",0.426
+R05485,2,"Entorn, Comarca i Excursions",0.652
+R05486,2,"Entorn, Comarca i Excursions",0.872
+R05489,0,Qualitat-Preu i Servei,0.805
+R05494,2,"Entorn, Comarca i Excursions",0.871
+R05498,1,Cuina Tradicional i Brasa,0.625
+R05501,0,Qualitat-Preu i Servei,0.703
+R05502,3,"Plats, Carta i Experiència",0.603
+R05514,2,"Entorn, Comarca i Excursions",0.487
+R05523,3,"Plats, Carta i Experiència",0.87
+R05525,3,"Plats, Carta i Experiència",0.568
+R05526,2,"Entorn, Comarca i Excursions",0.923
+R05527,2,"Entorn, Comarca i Excursions",0.625
+R05530,0,Qualitat-Preu i Servei,0.842
+R05535,3,"Plats, Carta i Experiència",0.711
+R05537,3,"Plats, Carta i Experiència",0.438
+R05540,2,"Entorn, Comarca i Excursions",0.479
+R05543,2,"Entorn, Comarca i Excursions",0.523
+R05548,2,"Entorn, Comarca i Excursions",0.788
+R05553,2,"Entorn, Comarca i Excursions",0.73
+R05559,3,"Plats, Carta i Experiència",0.936
+R05563,2,"Entorn, Comarca i Excursions",0.625
+R05573,2,"Entorn, Comarca i Excursions",0.738
+R05579,1,Cuina Tradicional i Brasa,0.915
+R05583,2,"Entorn, Comarca i Excursions",0.453
+R05599,3,"Plats, Carta i Experiència",0.599
+R05604,1,Cuina Tradicional i Brasa,0.929
+R05606,3,"Plats, Carta i Experiència",0.628
+R05607,2,"Entorn, Comarca i Excursions",0.419
+R05610,2,"Entorn, Comarca i Excursions",0.488
+R05617,2,"Entorn, Comarca i Excursions",0.439
+R05620,0,Qualitat-Preu i Servei,0.25
+R05629,0,Qualitat-Preu i Servei,0.494
+R05631,2,"Entorn, Comarca i Excursions",0.64
+R05635,2,"Entorn, Comarca i Excursions",0.714
+R05640,0,Qualitat-Preu i Servei,0.575
+R05643,0,Qualitat-Preu i Servei,0.643
+R05645,2,"Entorn, Comarca i Excursions",0.494
+R05648,2,"Entorn, Comarca i Excursions",0.553
+R05650,0,Qualitat-Preu i Servei,0.383
+R05652,2,"Entorn, Comarca i Excursions",0.846
+R05663,3,"Plats, Carta i Experiència",0.947
+R05671,2,"Entorn, Comarca i Excursions",0.377
+R05676,2,"Entorn, Comarca i Excursions",0.935
+R05681,3,"Plats, Carta i Experiència",0.886
+R05690,2,"Entorn, Comarca i Excursions",0.581
+R05702,3,"Plats, Carta i Experiència",0.559
+R05714,2,"Entorn, Comarca i Excursions",0.712
+R05716,3,"Plats, Carta i Experiència",0.463
+R05717,3,"Plats, Carta i Experiència",0.443
+R05719,3,"Plats, Carta i Experiència",0.737
