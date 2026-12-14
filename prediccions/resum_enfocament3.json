@@ -1,0 +1,165 @@
+{
+  "dispositiu_gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "model_seleccionat": "Qwen/Qwen2.5-1.5B-Instruct",
+  "baseline": {
+    "nom": "Baseline (sempre positiu)",
+    "accuracy": 0.9441,
+    "f1_macro": 0.3237,
+    "f1_positiu": 0.9712,
+    "f1_neutre": 0.0,
+    "f1_negatiu": 0.0,
+    "temps_ms": 0.0,
+    "confusion_matrix_pos_neu_neg": [
+      [
+        1080,
+        0,
+        0
+      ],
+      [
+        23,
+        0,
+        0
+      ],
+      [
+        41,
+        0,
+        0
+      ]
+    ]
+  },
+  "aina_roberta_nli": {
+    "nom": "Transformer Català NLI (projecte-aina/roberta-base-ca-v2-cased-te)",
+    "accuracy": 0.9458,
+    "f1_macro": 0.5281,
+    "f1_positiu": 0.9765,
+    "f1_neutre": 0.125,
+    "f1_negatiu": 0.4828,
+    "temps_ms": 8.4924,
+    "confusion_matrix_pos_neu_neg": [
+      [
+        1059,
+        4,
+        17
+      ],
+      [
+        13,
+        2,
+        8
+      ],
+      [
+        17,
+        3,
+        21
+      ]
+    ],
+    "calibratge_train": {
+      "t_neg": -0.2,
+      "t_pos": -0.1,
+      "val_f1_macro": 0.5243
+    }
+  },
+  "llm_fewshot_absa": {
+    "nom": "LLM Few-Shot + ABSA (Qwen/Qwen2.5-1.5B-Instruct)",
+    "accuracy": 0.924,
+    "f1_macro": 0.5827,
+    "f1_positiu": 0.9661,
+    "f1_neutre": 0.0811,
+    "f1_negatiu": 0.7009,
+    "temps_ms": 557.5997,
+    "confusion_matrix_pos_neu_neg": [
+      [
+        1013,
+        48,
+        19
+      ],
+      [
+        4,
+        3,
+        16
+      ],
+      [
+        0,
+        0,
+        41
+      ]
+    ]
+  },
+  "tokens_totals_llm": {
+    "input_tokens": 793683,
+    "output_tokens": 45384
+  },
+  "validacio_absa_notes_reals": {
+    "servei": {
+      "negatiu": {
+        "count": 82,
+        "mean": 3.9
+      },
+      "neutre": {
+        "count": 38,
+        "mean": 7.03
+      },
+      "no_mencionat": {
+        "count": 265,
+        "mean": 7.42
+      },
+      "positiu": {
+        "count": 759,
+        "mean": 7.82
+      }
+    },
+    "menjar": {
+      "negatiu": {
+        "count": 74,
+        "mean": 4.46
+      },
+      "neutre": {
+        "count": 9,
+        "mean": 6.89
+      },
+      "no_mencionat": {
+        "count": 40,
+        "mean": 6.65
+      },
+      "positiu": {
+        "count": 1021,
+        "mean": 8.09
+      }
+    },
+    "qualitat_preu": {
+      "negatiu": {
+        "count": 181,
+        "mean": 5.54
+      },
+      "neutre": {
+        "count": 21,
+        "mean": 7.05
+      },
+      "no_mencionat": {
+        "count": 212,
+        "mean": 7.79
+      },
+      "positiu": {
+        "count": 730,
+        "mean": 8.01
+      }
+    },
+    "ambient": {
+      "negatiu": {
+        "count": 70,
+        "mean": 5.07
+      },
+      "neutre": {
+        "count": 15,
+        "mean": 6.53
+      },
+      "no_mencionat": {
+        "count": 311,
+        "mean": 7.41
+      },
+      "positiu": {
+        "count": 748,
+        "mean": 8.01
+      }
+    }
+  }
+}

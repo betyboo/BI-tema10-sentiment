@@ -1,0 +1,108 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "tbl_detall",
+  "position": {
+    "x": 24,
+    "y": 128,
+    "z": 4,
+    "width": 1232,
+    "height": 572,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Ressenyes"
+                    }
+                  },
+                  "Property": "id"
+                }
+              },
+              "queryRef": "Fact_Ressenyes.id",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Tema"
+                    }
+                  },
+                  "Property": "tema_nom"
+                }
+              },
+              "queryRef": "Dim_Tema.tema_nom",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Ressenyes"
+                    }
+                  },
+                  "Property": "sentiment_real"
+                }
+              },
+              "queryRef": "Fact_Ressenyes.sentiment_real",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Model"
+                    }
+                  },
+                  "Property": "nom_model"
+                }
+              },
+              "queryRef": "Dim_Model.nom_model",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Prediccions"
+                    }
+                  },
+                  "Property": "sentiment_predit"
+                }
+              },
+              "queryRef": "Fact_Prediccions.sentiment_predit",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Ressenyes"
+                    }
+                  },
+                  "Property": "text"
+                }
+              },
+              "queryRef": "Fact_Ressenyes.text",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

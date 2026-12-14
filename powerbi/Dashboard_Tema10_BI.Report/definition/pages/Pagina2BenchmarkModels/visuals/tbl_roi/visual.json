@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "tbl_roi",
+  "position": {
+    "x": 600,
+    "y": 428,
+    "z": 8,
+    "width": 656,
+    "height": 272,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Model"
+                    }
+                  },
+                  "Property": "nom_model"
+                }
+              },
+              "queryRef": "Dim_Model.nom_model",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "F1-Macro"
+                }
+              },
+              "queryRef": "_Mesures.F1-Macro"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Accuracy"
+                }
+              },
+              "queryRef": "_Mesures.Accuracy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Recall Negatiu (% Queixes Detectades)"
+                }
+              },
+              "queryRef": "_Mesures.Recall Negatiu (% Queixes Detectades)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Temps Mitjà Inferència (ms)"
+                }
+              },
+              "queryRef": "_Mesures.Temps Mitjà Inferència (ms)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Cost per 10.000 Ressenyes (€)"
+                }
+              },
+              "queryRef": "_Mesures.Cost per 10.000 Ressenyes (€)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

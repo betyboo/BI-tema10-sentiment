@@ -1,0 +1,589 @@
+{
+  "name": "SemanticModel",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "ca-ES",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "RutaProjecte",
+        "kind": "m",
+        "expression": "\"C:\\Users\\User\\.gemini\\antigravity\\scratch\\BI-tema10-sentiment\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "tables": [
+      {
+        "name": "Dim_Tema",
+        "columns": [
+          {
+            "name": "tema_id",
+            "dataType": "int64",
+            "sourceColumn": "tema_id"
+          },
+          {
+            "name": "tema_nom",
+            "dataType": "string",
+            "sourceColumn": "tema_nom"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Tema",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(RutaProjecte & \"\\temes_test.csv\"), [Delimiter=\",\", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Capcaleres = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipus = Table.TransformColumnTypes(Capcaleres, {{\"tema_id\", Int64.Type}, {\"tema_nom\", type text}}, \"en-US\"),",
+                "    Columnes = Table.SelectColumns(Tipus, {\"tema_id\", \"tema_nom\"}),",
+                "    Unics = Table.Distinct(Columnes, {\"tema_id\"}),",
+                "    Ordenat = Table.Sort(Unics, {{\"tema_id\", Order.Ascending}})",
+                "in",
+                "    Ordenat"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Model",
+        "columns": [
+          {
+            "name": "model_id",
+            "dataType": "string",
+            "sourceColumn": "model_id"
+          },
+          {
+            "name": "nom_model",
+            "dataType": "string",
+            "sourceColumn": "nom_model",
+            "sortByColumn": "ordre"
+          },
+          {
+            "name": "familia",
+            "dataType": "string",
+            "sourceColumn": "familia"
+          },
+          {
+            "name": "ordre",
+            "dataType": "int64",
+            "sourceColumn": "ordre"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Model",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = #table(",
+                "        type table [model_id = text, nom_model = text, familia = text, ordre = Int64.Type],",
+                "        {",
+                "            {\"prediccions_lexicon\", \"1. Lexicon (ML-SentiCon)\", \"Basat en regles / Diccionari\", 1},",
+                "            {\"prediccions_ml\", \"2. ML Clàssic (TF-IDF + LogReg)\", \"Aprenentatge supervisat clàssic\", 2},",
+                "            {\"prediccions_llm\", \"3. Transformer / LLM + ABSA\", \"Deep Learning / Models de llenguatge\", 3}",
+                "        }",
+                "    )",
+                "in",
+                "    Origen"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Sentiment",
+        "columns": [
+          {
+            "name": "sentiment",
+            "dataType": "string",
+            "sourceColumn": "sentiment"
+          },
+          {
+            "name": "etiqueta",
+            "dataType": "string",
+            "sourceColumn": "etiqueta",
+            "sortByColumn": "ordre"
+          },
+          {
+            "name": "ordre",
+            "dataType": "int64",
+            "sourceColumn": "ordre"
+          },
+          {
+            "name": "color_hex",
+            "dataType": "string",
+            "sourceColumn": "color_hex"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Sentiment",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = #table(",
+                "        type table [sentiment = text, etiqueta = text, ordre = Int64.Type, color_hex = text],",
+                "        {",
+                "            {\"positiu\", \"Positiu\", 1, \"#2ECC71\"},",
+                "            {\"neutre\", \"Neutre\", 2, \"#F39C12\"},",
+                "            {\"negatiu\", \"Negatiu\", 3, \"#E74C3C\"}",
+                "        }",
+                "    )",
+                "in",
+                "    Origen"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Dim_Calendari",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Date",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "sourceColumn": "[Date]",
+            "isKey": true,
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Any",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "sourceColumn": "[Any]"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Trimestre",
+            "dataType": "string",
+            "isNameInferred": true,
+            "sourceColumn": "[Trimestre]"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Mes_Num",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "sourceColumn": "[Mes_Num]"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Mes_Nom",
+            "dataType": "string",
+            "isNameInferred": true,
+            "sourceColumn": "[Mes_Nom]",
+            "sortByColumn": "Mes_Num"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Dim_Calendari",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": [
+                "ADDCOLUMNS (",
+                "    CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2025, 12, 31 ) ),",
+                "    \"Any\", YEAR ( [Date] ),",
+                "    \"Trimestre\", \"T\" & FORMAT ( [Date], \"Q\" ),",
+                "    \"Mes_Num\", MONTH ( [Date] ),",
+                "    \"Mes_Nom\", SWITCH ( MONTH ( [Date] ), 1, \"Gener\", 2, \"Febrer\", 3, \"Març\", 4, \"Abril\", 5, \"Maig\", 6, \"Juny\", 7, \"Juliol\", 8, \"Agost\", 9, \"Setembre\", 10, \"Octubre\", 11, \"Novembre\", 12, \"Desembre\" )",
+                ")"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fact_Ressenyes",
+        "columns": [
+          {
+            "name": "id",
+            "dataType": "string",
+            "sourceColumn": "id"
+          },
+          {
+            "name": "text",
+            "dataType": "string",
+            "sourceColumn": "text"
+          },
+          {
+            "name": "data",
+            "dataType": "dateTime",
+            "sourceColumn": "data",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "servei",
+            "dataType": "int64",
+            "sourceColumn": "servei"
+          },
+          {
+            "name": "menjar",
+            "dataType": "int64",
+            "sourceColumn": "menjar"
+          },
+          {
+            "name": "qualitat_preu",
+            "dataType": "int64",
+            "sourceColumn": "qualitat_preu"
+          },
+          {
+            "name": "ambient",
+            "dataType": "int64",
+            "sourceColumn": "ambient"
+          },
+          {
+            "name": "sentiment_real",
+            "dataType": "string",
+            "sourceColumn": "sentiment_real"
+          },
+          {
+            "name": "tema_id",
+            "dataType": "int64",
+            "sourceColumn": "tema_id"
+          },
+          {
+            "name": "probabilitat_tema",
+            "dataType": "double",
+            "sourceColumn": "probabilitat_tema"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Ressenyes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    TestAmbCsvQuotes = Csv.Document(File.Contents(RutaProjecte & \"\\test.csv\"), [Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    TestCap = Table.PromoteHeaders(TestAmbCsvQuotes, [PromoteAllScalars=true]),",
+                "    TestTipus = Table.TransformColumnTypes(TestCap, {{\"id\", type text}, {\"text\", type text}, {\"data\", type date}, {\"servei\", Int64.Type}, {\"menjar\", Int64.Type}, {\"qualitat_preu\", Int64.Type}, {\"ambient\", Int64.Type}, {\"sentiment_real\", type text}}, \"en-US\"),",
+                "    TemesCsv = Csv.Document(File.Contents(RutaProjecte & \"\\temes_test.csv\"), [Delimiter=\",\", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    TemesCap = Table.PromoteHeaders(TemesCsv, [PromoteAllScalars=true]),",
+                "    TemesTipus = Table.TransformColumnTypes(TemesCap, {{\"id\", type text}, {\"tema_id\", Int64.Type}, {\"probabilitat_tema\", type number}}, \"en-US\"),",
+                "    JoinTemes = Table.NestedJoin(TestTipus, {\"id\"}, TemesTipus, {\"id\"}, \"Temes\", JoinKind.LeftOuter),",
+                "    ExpandeixTemes = Table.ExpandTableColumn(JoinTemes, \"Temes\", {\"tema_id\", \"probabilitat_tema\"}, {\"tema_id\", \"probabilitat_tema\"})",
+                "in",
+                "    ExpandeixTemes"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fact_Prediccions",
+        "columns": [
+          {
+            "name": "model_id",
+            "dataType": "string",
+            "sourceColumn": "model_id"
+          },
+          {
+            "name": "id",
+            "dataType": "string",
+            "sourceColumn": "id"
+          },
+          {
+            "name": "sentiment_predit",
+            "dataType": "string",
+            "sourceColumn": "sentiment_predit"
+          },
+          {
+            "name": "temps_ms",
+            "dataType": "double",
+            "sourceColumn": "temps_ms"
+          },
+          {
+            "name": "cost_eur",
+            "dataType": "double",
+            "sourceColumn": "cost_eur"
+          },
+          {
+            "name": "sentiment_real",
+            "dataType": "string",
+            "sourceColumn": "sentiment_real"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Prediccions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Carpeta = Folder.Files(RutaProjecte & \"\\prediccions\"),",
+                "    FiltraModels = Table.SelectRows(Carpeta, each Text.StartsWith([Name], \"prediccions_\") and Text.EndsWith([Name], \".csv\")),",
+                "    LlegeixFitxer = Table.AddColumn(FiltraModels, \"Dades\", each Table.PromoteHeaders(Csv.Document([Content], [Delimiter=\",\", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true])),",
+                "    ModelId = Table.AddColumn(LlegeixFitxer, \"model_id\", each Text.BeforeDelimiter([Name], \".csv\"), type text),",
+                "    Selecciona = Table.SelectColumns(ModelId, {\"model_id\", \"Dades\"}),",
+                "    Expandeix = Table.ExpandTableColumn(Selecciona, \"Dades\", {\"id\", \"sentiment_predit\", \"temps_ms\", \"cost_eur\"}),",
+                "    Tipus = Table.TransformColumnTypes(Expandeix, {{\"model_id\", type text}, {\"id\", type text}, {\"sentiment_predit\", type text}, {\"temps_ms\", type number}, {\"cost_eur\", type number}}, \"en-US\"),",
+                "    NetejaEtiqueta = Table.TransformColumns(Tipus, {{\"sentiment_predit\", each Text.Lower(Text.Trim(_)), type text}}),",
+                "    JoinReal = Table.NestedJoin(NetejaEtiqueta, {\"id\"}, Fact_Ressenyes, {\"id\"}, \"Ressenya\", JoinKind.LeftOuter),",
+                "    ExpandeixReal = Table.ExpandTableColumn(JoinReal, \"Ressenya\", {\"sentiment_real\"}, {\"sentiment_real\"})",
+                "in",
+                "    ExpandeixReal"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Fact_Aspectes",
+        "columns": [
+          {
+            "name": "id",
+            "dataType": "string",
+            "sourceColumn": "id"
+          },
+          {
+            "name": "aspecte_codi",
+            "dataType": "string",
+            "sourceColumn": "aspecte_codi"
+          },
+          {
+            "name": "nota_real_1_10",
+            "dataType": "int64",
+            "sourceColumn": "nota_real_1_10"
+          },
+          {
+            "name": "polaritat_llm",
+            "dataType": "string",
+            "sourceColumn": "polaritat_llm"
+          },
+          {
+            "name": "Aspecte",
+            "dataType": "string",
+            "sourceColumn": "Aspecte"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Fact_Aspectes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Base = Table.SelectColumns(Fact_Ressenyes, {\"id\", \"servei\", \"menjar\", \"qualitat_preu\", \"ambient\"}),",
+                "    UnpivotReals = Table.UnpivotOtherColumns(Base, {\"id\"}, \"aspecte_codi\", \"nota_real_1_10\"),",
+                "    AspectesLlmCsv = Csv.Document(File.Contents(RutaProjecte & \"\\prediccions\\aspectes_llm.csv\"), [Delimiter=\",\", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    AspectesLlmCap = Table.PromoteHeaders(AspectesLlmCsv, [PromoteAllScalars=true]),",
+                "    RenombraLlm = Table.RenameColumns(AspectesLlmCap, {{\"asp_servei\", \"servei\"}, {\"asp_menjar\", \"menjar\"}, {\"asp_qualitat_preu\", \"qualitat_preu\"}, {\"asp_ambient\", \"ambient\"}}),",
+                "    UnpivotLlm = Table.UnpivotOtherColumns(RenombraLlm, {\"id\"}, \"aspecte_codi\", \"polaritat_llm\"),",
+                "    JoinAbsa = Table.NestedJoin(UnpivotReals, {\"id\", \"aspecte_codi\"}, UnpivotLlm, {\"id\", \"aspecte_codi\"}, \"ABSA\", JoinKind.LeftOuter),",
+                "    ExpandeixAbsa = Table.ExpandTableColumn(JoinAbsa, \"ABSA\", {\"polaritat_llm\"}, {\"polaritat_llm\"}),",
+                "    NomLlegible = Table.AddColumn(ExpandeixAbsa, \"Aspecte\", each if [aspecte_codi] = \"servei\" then \"Servei\" else if [aspecte_codi] = \"menjar\" then \"Menjar\" else if [aspecte_codi] = \"qualitat_preu\" then \"Qualitat-Preu\" else \"Ambient\", type text),",
+                "    Tipus = Table.TransformColumnTypes(NomLlegible, {{\"nota_real_1_10\", Int64.Type}, {\"polaritat_llm\", type text}}, \"en-US\")",
+                "in",
+                "    Tipus"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Mesures",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Col",
+            "dataType": "int64",
+            "isHidden": true,
+            "isNameInferred": false,
+            "sourceColumn": "[Value]"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Mesures",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "{1}"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Ressenyes",
+            "expression": "COUNTROWS ( Fact_Ressenyes )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "% Ressenyes Positives (Real)",
+            "expression": "DIVIDE ( CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = \"positiu\" ), COUNTROWS ( Fact_Ressenyes ), 0 )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "% Ressenyes Negatives (Real)",
+            "expression": "DIVIDE ( CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = \"negatiu\" ), COUNTROWS ( Fact_Ressenyes ), 0 )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "% Ressenyes Neutres (Real)",
+            "expression": "DIVIDE ( CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = \"neutre\" ), COUNTROWS ( Fact_Ressenyes ), 0 )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Nota Mitjana Servei",
+            "expression": "AVERAGE ( Fact_Ressenyes[servei] )",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Nota Mitjana Menjar",
+            "expression": "AVERAGE ( Fact_Ressenyes[menjar] )",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Nota Mitjana Qualitat-Preu",
+            "expression": "AVERAGE ( Fact_Ressenyes[qualitat_preu] )",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Nota Mitjana Ambient",
+            "expression": "AVERAGE ( Fact_Ressenyes[ambient] )",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Nota Global Mitjana (1-10)",
+            "expression": "AVERAGEX ( Fact_Ressenyes, ( Fact_Ressenyes[servei] + Fact_Ressenyes[menjar] + Fact_Ressenyes[qualitat_preu] + Fact_Ressenyes[ambient] ) / 4.0 )",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Total Prediccions",
+            "expression": "COUNTROWS ( Fact_Prediccions )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Encerts",
+            "expression": "CALCULATE ( COUNTROWS ( Fact_Prediccions ), FILTER ( Fact_Prediccions, Fact_Prediccions[sentiment_predit] = Fact_Prediccions[sentiment_real] ) )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Accuracy",
+            "expression": "DIVIDE ( [Encerts], [Total Prediccions], 0 )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Baseline Accuracy (Sempre Positiu)",
+            "expression": "CALCULATE ( DIVIDE ( CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = \"positiu\" ), COUNTROWS ( Fact_Ressenyes ), 0 ), REMOVEFILTERS ( Dim_Sentiment ) )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "F1 Positiu",
+            "expression": "VAR _TP = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"positiu\", Fact_Prediccions[sentiment_predit] = \"positiu\" ) VAR _FP = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] <> \"positiu\", Fact_Prediccions[sentiment_predit] = \"positiu\" ) VAR _FN = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"positiu\", Fact_Prediccions[sentiment_predit] <> \"positiu\" ) RETURN DIVIDE ( 2 * _TP, ( 2 * _TP ) + _FP + _FN, 0 )",
+            "formatString": "0.0000"
+          },
+          {
+            "name": "F1 Neutre",
+            "expression": "VAR _TP = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"neutre\", Fact_Prediccions[sentiment_predit] = \"neutre\" ) VAR _FP = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] <> \"neutre\", Fact_Prediccions[sentiment_predit] = \"neutre\" ) VAR _FN = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"neutre\", Fact_Prediccions[sentiment_predit] <> \"neutre\" ) RETURN DIVIDE ( 2 * _TP, ( 2 * _TP ) + _FP + _FN, 0 )",
+            "formatString": "0.0000"
+          },
+          {
+            "name": "F1 Negatiu",
+            "expression": "VAR _TP = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"negatiu\", Fact_Prediccions[sentiment_predit] = \"negatiu\" ) VAR _FP = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] <> \"negatiu\", Fact_Prediccions[sentiment_predit] = \"negatiu\" ) VAR _FN = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"negatiu\", Fact_Prediccions[sentiment_predit] <> \"negatiu\" ) RETURN DIVIDE ( 2 * _TP, ( 2 * _TP ) + _FP + _FN, 0 )",
+            "formatString": "0.0000"
+          },
+          {
+            "name": "F1-Macro",
+            "expression": "DIVIDE ( [F1 Positiu] + [F1 Neutre] + [F1 Negatiu], 3, 0 )",
+            "formatString": "0.0000"
+          },
+          {
+            "name": "Baseline F1-Macro",
+            "expression": "VAR _Pos = CALCULATE ( COUNTROWS ( Fact_Ressenyes ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Ressenyes[sentiment_real] = \"positiu\" ) VAR _Total = CALCULATE ( COUNTROWS ( Fact_Ressenyes ), REMOVEFILTERS ( Dim_Sentiment ) ) VAR _F1Pos = DIVIDE ( 2 * _Pos, _Pos + _Total, 0 ) RETURN DIVIDE ( _F1Pos, 3, 0 )",
+            "formatString": "0.0000"
+          },
+          {
+            "name": "Recall Negatiu (% Queixes Detectades)",
+            "expression": "VAR _TP = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"negatiu\", Fact_Prediccions[sentiment_predit] = \"negatiu\" ) VAR _TotNeg = CALCULATE ( COUNTROWS ( Fact_Prediccions ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Prediccions[sentiment_real] = \"negatiu\" ) RETURN DIVIDE ( _TP, _TotNeg, 0 )",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Temps Mitjà Inferència (ms)",
+            "expression": "AVERAGE ( Fact_Prediccions[temps_ms] )",
+            "formatString": "0.0000"
+          },
+          {
+            "name": "Cost Mitjà per Ressenya (€)",
+            "expression": "AVERAGE ( Fact_Prediccions[cost_eur] )",
+            "formatString": "0.00000"
+          },
+          {
+            "name": "Cost per 10.000 Ressenyes (€)",
+            "expression": "AVERAGE ( Fact_Prediccions[cost_eur] ) * 10000",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Total Mencions Aspecte",
+            "expression": "COUNTROWS ( Fact_Aspectes )",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Rel_Calendari_Ressenyes",
+        "fromTable": "Fact_Ressenyes",
+        "fromColumn": "data",
+        "toTable": "Dim_Calendari",
+        "toColumn": "Date"
+      },
+      {
+        "name": "Rel_Tema_Ressenyes",
+        "fromTable": "Fact_Ressenyes",
+        "fromColumn": "tema_id",
+        "toTable": "Dim_Tema",
+        "toColumn": "tema_id"
+      },
+      {
+        "name": "Rel_Sentiment_Ressenyes",
+        "fromTable": "Fact_Ressenyes",
+        "fromColumn": "sentiment_real",
+        "toTable": "Dim_Sentiment",
+        "toColumn": "sentiment"
+      },
+      {
+        "name": "Rel_Ressenyes_Prediccions",
+        "fromTable": "Fact_Prediccions",
+        "fromColumn": "id",
+        "toTable": "Fact_Ressenyes",
+        "toColumn": "id"
+      },
+      {
+        "name": "Rel_Ressenyes_Aspectes",
+        "fromTable": "Fact_Aspectes",
+        "fromColumn": "id",
+        "toTable": "Fact_Ressenyes",
+        "toColumn": "id"
+      },
+      {
+        "name": "Rel_Model_Prediccions",
+        "fromTable": "Fact_Prediccions",
+        "fromColumn": "model_id",
+        "toTable": "Dim_Model",
+        "toColumn": "model_id"
+      }
+    ]
+  }
+}

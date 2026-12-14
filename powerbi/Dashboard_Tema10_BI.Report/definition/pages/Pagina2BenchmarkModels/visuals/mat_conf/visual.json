@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "mat_conf",
+  "position": {
+    "x": 24,
+    "y": 428,
+    "z": 7,
+    "width": 560,
+    "height": 272,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Prediccions"
+                    }
+                  },
+                  "Property": "sentiment_real"
+                }
+              },
+              "queryRef": "Fact_Prediccions.sentiment_real",
+              "active": true
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Prediccions"
+                    }
+                  },
+                  "Property": "sentiment_predit"
+                }
+              },
+              "queryRef": "Fact_Prediccions.sentiment_predit",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Total Prediccions"
+                }
+              },
+              "queryRef": "_Mesures.Total Prediccions"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

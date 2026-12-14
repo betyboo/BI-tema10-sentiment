@@ -1,0 +1,94 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "col_f1_cls",
+  "position": {
+    "x": 640,
+    "y": 132,
+    "z": 6,
+    "width": 616,
+    "height": 280,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Model"
+                    }
+                  },
+                  "Property": "nom_model"
+                }
+              },
+              "queryRef": "Dim_Model.nom_model",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "F1 Positiu"
+                }
+              },
+              "queryRef": "_Mesures.F1 Positiu"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "F1 Negatiu"
+                }
+              },
+              "queryRef": "_Mesures.F1 Negatiu"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "F1 Neutre"
+                }
+              },
+              "queryRef": "_Mesures.F1 Neutre"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Recall Negatiu (% Queixes Detectades)"
+                }
+              },
+              "queryRef": "_Mesures.Recall Negatiu (% Queixes Detectades)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

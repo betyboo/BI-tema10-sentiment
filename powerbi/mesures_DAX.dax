@@ -1,0 +1,197 @@
+// ============================================================================
+// MESURES DAX — TEMA 10 BI: MINERIA DE TEXT I ANÀLISI DE SENTIMENT (GUIACAT)
+// Crea una taula buida anomenada "_Mesures" a Power BI i afegeix-hi aquestes mesures.
+// Requisit de columnes a Fact_Prediccions:
+//   id, model_id, sentiment_predit, sentiment_real, temps_ms, cost_eur
+// ============================================================================
+
+// --- 1. VOLUM I KPIS DE NEGOCI (Fact_Ressenyes) ---
+
+Total Ressenyes =
+COUNTROWS ( Fact_Ressenyes )
+
+% Ressenyes Positives (Real) =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = "positiu" ),
+    COUNTROWS ( Fact_Ressenyes ),
+    0
+)
+
+% Ressenyes Negatives (Real) =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = "negatiu" ),
+    COUNTROWS ( Fact_Ressenyes ),
+    0
+)
+
+% Ressenyes Neutres (Real) =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = "neutre" ),
+    COUNTROWS ( Fact_Ressenyes ),
+    0
+)
+
+Nota Mitjana Servei = AVERAGE ( Fact_Ressenyes[servei] )
+Nota Mitjana Menjar = AVERAGE ( Fact_Ressenyes[menjar] )
+Nota Mitjana Qualitat-Preu = AVERAGE ( Fact_Ressenyes[qualitat_preu] )
+Nota Mitjana Ambient = AVERAGE ( Fact_Ressenyes[ambient] )
+
+Nota Global Mitjana (1-10) =
+AVERAGEX (
+    Fact_Ressenyes,
+    ( Fact_Ressenyes[servei] + Fact_Ressenyes[menjar] + Fact_Ressenyes[qualitat_preu] + Fact_Ressenyes[ambient] ) / 4.0
+)
+
+
+// --- 2. MÈTRIQUES D'AVALUACIÓ DE MODELS (Fact_Prediccions) ---
+
+Total Prediccions =
+COUNTROWS ( Fact_Prediccions )
+
+Encerts =
+CALCULATE (
+    COUNTROWS ( Fact_Prediccions ),
+    FILTER (
+        Fact_Prediccions,
+        Fact_Prediccions[sentiment_predit] = Fact_Prediccions[sentiment_real]
+    )
+)
+
+Accuracy =
+DIVIDE ( [Encerts], [Total Prediccions], 0 )
+
+Baseline Accuracy (Sempre Positiu) =
+CALCULATE (
+    DIVIDE (
+        CALCULATE ( COUNTROWS ( Fact_Ressenyes ), Fact_Ressenyes[sentiment_real] = "positiu" ),
+        COUNTROWS ( Fact_Ressenyes ),
+        0
+    ),
+    REMOVEFILTERS ( Dim_Sentiment )
+)
+
+// F1 per a la classe POSITIU: 2*TP / (2*TP + FP + FN)
+F1 Positiu =
+VAR _TP =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "positiu",
+        Fact_Prediccions[sentiment_predit] = "positiu"
+    )
+VAR _FP =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] <> "positiu",
+        Fact_Prediccions[sentiment_predit] = "positiu"
+    )
+VAR _FN =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "positiu",
+        Fact_Prediccions[sentiment_predit] <> "positiu"
+    )
+RETURN
+    DIVIDE ( 2 * _TP, ( 2 * _TP ) + _FP + _FN, 0 )
+
+// F1 per a la classe NEUTRE
+F1 Neutre =
+VAR _TP =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "neutre",
+        Fact_Prediccions[sentiment_predit] = "neutre"
+    )
+VAR _FP =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] <> "neutre",
+        Fact_Prediccions[sentiment_predit] = "neutre"
+    )
+VAR _FN =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "neutre",
+        Fact_Prediccions[sentiment_predit] <> "neutre"
+    )
+RETURN
+    DIVIDE ( 2 * _TP, ( 2 * _TP ) + _FP + _FN, 0 )
+
+// F1 per a la classe NEGATIU
+F1 Negatiu =
+VAR _TP =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "negatiu",
+        Fact_Prediccions[sentiment_predit] = "negatiu"
+    )
+VAR _FP =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] <> "negatiu",
+        Fact_Prediccions[sentiment_predit] = "negatiu"
+    )
+VAR _FN =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "negatiu",
+        Fact_Prediccions[sentiment_predit] <> "negatiu"
+    )
+RETURN
+    DIVIDE ( 2 * _TP, ( 2 * _TP ) + _FP + _FN, 0 )
+
+// MÈTRICA PRINCIPAL DEL CONTRACTE: F1-MACRO (mitjana no ponderada de les 3 classes)
+F1-Macro =
+DIVIDE ( [F1 Positiu] + [F1 Neutre] + [F1 Negatiu], 3, 0 )
+
+// Baseline F1-Macro (Sempre Positiu = 0,3237 global)
+Baseline F1-Macro =
+VAR _Pos =
+    CALCULATE ( COUNTROWS ( Fact_Ressenyes ), REMOVEFILTERS ( Dim_Sentiment ), Fact_Ressenyes[sentiment_real] = "positiu" )
+VAR _Total =
+    CALCULATE ( COUNTROWS ( Fact_Ressenyes ), REMOVEFILTERS ( Dim_Sentiment ) )
+VAR _F1PosBaseline =
+    DIVIDE ( 2 * _Pos, _Pos + _Total, 0 )
+RETURN
+    DIVIDE ( _F1PosBaseline, 3, 0 )
+
+// Recall Negatiu (% de clients insatisfets detectats pel model)
+Recall Negatiu (% Queixes Detectades) =
+VAR _TP =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "negatiu",
+        Fact_Prediccions[sentiment_predit] = "negatiu"
+    )
+VAR _TotalNeg =
+    CALCULATE (
+        COUNTROWS ( Fact_Prediccions ),
+        REMOVEFILTERS ( Dim_Sentiment ),
+        Fact_Prediccions[sentiment_real] = "negatiu"
+    )
+RETURN
+    DIVIDE ( _TP, _TotalNeg, 0 )
+
+
+// --- 3. EFICIÈNCIA OPERATIVA I COST (ROI EN BI) ---
+
+Temps Mitjà Inferència (ms) =
+AVERAGE ( Fact_Prediccions[temps_ms] )
+
+Temps Total Lot Test (segons) =
+DIVIDE ( SUM ( Fact_Prediccions[temps_ms] ), 1000, 0 )
+
+Cost Mitjà per Ressenya (€) =
+AVERAGE ( Fact_Prediccions[cost_eur] )
+
+Cost per 10.000 Ressenyes (€) =
+AVERAGE ( Fact_Prediccions[cost_eur] ) * 10000

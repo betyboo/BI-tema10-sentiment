@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "col_absa",
+  "position": {
+    "x": 510,
+    "y": 140,
+    "z": 7,
+    "width": 472,
+    "height": 270,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "stackedBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Aspectes"
+                    }
+                  },
+                  "Property": "Aspecte"
+                }
+              },
+              "queryRef": "Fact_Aspectes.Aspecte",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Aspectes"
+                    }
+                  },
+                  "Property": "polaritat_llm"
+                }
+              },
+              "queryRef": "Fact_Aspectes.polaritat_llm",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Total Mencions Aspecte"
+                }
+              },
+              "queryRef": "_Mesures.Total Mencions Aspecte"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

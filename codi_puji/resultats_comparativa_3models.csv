@@ -1,0 +1,6 @@
+﻿model,accuracy,f1_macro,f1_positiu,f1_neutre,f1_negatiu,prec_negatiu,recall_negatiu,temps_ms,cost_eur
+Baseline (Sempre Positiu),0.9441,0.3237,0.9712,0.0,0.0,0.0,0.0,0.0,0.0
+1. Lexicon (ML-SentiCon + Domini),0.9152,0.5147,0.9633,0.1149,0.4658,0.5312,0.4146,11.547,0.0
+2. ML Clàssic (TF-IDF + LogReg),0.958,0.6014,0.9833,0.1,0.7209,0.6889,0.7561,0.0321,0.0
+3a. RoBERTa-base-ca-v2 (AINA NLI),0.9458,0.5281,0.9765,0.125,0.4828,0.4565,0.5122,8.4924,0.0
+3b. LLM Few-Shot + ABSA (Qwen2.5),0.924,0.5827,0.9661,0.0811,0.7009,0.5395,1.0,557.5997,0.0
